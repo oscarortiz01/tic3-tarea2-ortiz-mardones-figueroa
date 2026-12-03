@@ -1,0 +1,18 @@
+{
+  "seed": 20261118,
+  "best_epoch": 4,
+  "epochs_executed": 11,
+  "max_epochs_requested": 40,
+  "best_validation_f1": 0.9145959379051318,
+  "class_weights": [
+    0.9160221219062805,
+    0.9810650944709778,
+    1.4293103218078613,
+    0.9060109257698059,
+    0.9211111068725586
+  ],
+  "seconds": 0.7451446860000033,
+  "uses_validation": true,
+  "checkpoint": "modelo.pt",
+  "train_windows": 829
+}

@@ -1,0 +1,9 @@
+# Dependencias de entrenamiento, evaluación y exportación a C (Parte A · PC)
+# Para PyTorch CPU-only: pip install torch --index-url https://download.pytorch.org/whl/cpu
+numpy>=1.26
+scipy>=1.13
+scikit-learn>=1.5
+joblib>=1.4
+torch>=2.2
+matplotlib>=3.8
+pillow>=10.0

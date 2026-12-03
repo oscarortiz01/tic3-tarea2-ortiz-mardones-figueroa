@@ -1,0 +1,66 @@
+{
+  "status": "closed_verified_24_of_24",
+  "six_model_training_closed": true,
+  "random_grouped_session_evaluation_closed": true,
+  "three_held_out_subject_evaluations_closed": true,
+  "six_model_saving_closed": true,
+  "models": [
+    "Naive Bayes",
+    "Random Forest",
+    "SVM",
+    "CNN sobre GAF",
+    "LSTM",
+    "CNN+LSTM"
+  ],
+  "evaluations_verified": 24,
+  "predictions_reproduced": 19212,
+  "protected_files_unchanged": 346,
+  "model_artifact_files_unchanged": 703,
+  "same_raw_snapshot": true,
+  "same_windows": true,
+  "same_400x3_acceleration_inputs": true,
+  "same_outer_indices": true,
+  "same_class_order": [
+    "caminar",
+    "trotar",
+    "correr",
+    "saltar",
+    "quieto"
+  ],
+  "same_test_support": true,
+  "same_metric_definitions": true,
+  "inner_groups_and_training_scalers_verified": true,
+  "source_runs": [
+    {
+      "run": "entrenamiento/resultados/ml_20261118_163828",
+      "artifact_files": 120,
+      "manifest_sha256": "546f9385fd61d2a3b4804d97696ac2998ab275576255335b5b0abe2aecd2bca4",
+      "configuration_sha256": "4dd45560be2fe8aeffee8f28fdcb02a28ff1c58ed4976470fdcd964c8e228cc9"
+    },
+    {
+      "run": "entrenamiento/resultados/cnn_gaf_20261118_185120",
+      "artifact_files": 121,
+      "manifest_sha256": "3461a378dfc59b89c690d42e81fa63dc4a9902202184237c67e8d1fe8ec82c30",
+      "configuration_sha256": "4b88cbe7918ae53b3e0b8049e3d41eb7c55877f88fe9c0d48f95b1d8dfef0772"
+    },
+    {
+      "run": "entrenamiento/resultados/lstm_20261118_193911",
+      "artifact_files": 227,
+      "manifest_sha256": "d6e7c85c3237f5425f8ae158b8d56adcaafd4dd9471014287c57dde095c7e554",
+      "configuration_sha256": "9203a6b5a2b68a39b5446c527840393a19ee1a7cc2a36adb199b4657346f7e75"
+    },
+    {
+      "run": "entrenamiento/resultados/cnn_lstm_20261118_195004",
+      "artifact_files": 231,
+      "manifest_sha256": "6d1ecd09486cf1eff828fc9ce3e0cd6b25becd24f9de7acf196b43212b617f3f",
+      "configuration_sha256": "e379b37f72590528fd6f0e16532145393cfc375e5050b7f73e80f684fad43122"
+    }
+  ],
+  "missing_runs": [],
+  "demonstrated_failures": [],
+  "results_overwritten": false,
+  "scope": "Evaluaciones de las configuraciones registradas; no implica desempeño mínimo ni cierre de exportación.",
+  "C_export_prueba_pc_closed": false,
+  "hardware_access": false,
+  "B1_B2_started": false
+}

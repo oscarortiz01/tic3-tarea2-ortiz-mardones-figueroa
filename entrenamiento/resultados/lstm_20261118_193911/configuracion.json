@@ -1,0 +1,104 @@
+{
+  "status": "completed",
+  "started_at": "2026-11-18T19:39:14.332881-03:00",
+  "model": "LSTM",
+  "input_shape": [
+    2453,
+    400,
+    3
+  ],
+  "input_columns": [
+    "ax",
+    "ay",
+    "az"
+  ],
+  "unit": "g",
+  "fs_hz": 200,
+  "range_g": 8,
+  "tensor_order": "NTC",
+  "window_samples": 400,
+  "temporal_reduction": false,
+  "grid": [
+    {
+      "id": "h16_lr0.001",
+      "hidden": 16,
+      "learning_rate": 0.001
+    },
+    {
+      "id": "h16_lr0.003",
+      "hidden": 16,
+      "learning_rate": 0.003
+    },
+    {
+      "id": "h32_lr0.001",
+      "hidden": 32,
+      "learning_rate": 0.001
+    },
+    {
+      "id": "h32_lr0.003",
+      "hidden": 32,
+      "learning_rate": 0.003
+    }
+  ],
+  "max_inner_epochs": 30,
+  "early_stopping_patience": 6,
+  "early_stopping_min_delta": 0.0001,
+  "batch_size": 32,
+  "optimizer": "Adam",
+  "weight_decay": 0.0001,
+  "gradient_clip_norm": 1.0,
+  "class_weights": "n_fit/(5*conteo_clase_fit)",
+  "normalization": "Media y std poblacional por eje, sobre ventanas de entrenamiento de cada ajuste exclusivamente; sin normalización por ventana.",
+  "candidate_selection": "Mayor media de mejores F1 macro de los dos folds internos; empate: primer candidato en rejilla.",
+  "epoch_selection": "ceil(median(best_epoch de los dos folds internos del candidato seleccionado)); refit en todo train externo.",
+  "test_policy": "Prueba excluida de normalización, early stopping y elección de arquitectura/learning rate.",
+  "inner_groups": "Sesiones estratificadas para azar; sujetos para LOSO; mismos folds internos que etapas previas.",
+  "seed": 20261118,
+  "seed_policy": "base+10000*particion+100*candidato+fold; refit base+10000*particion+9999",
+  "cpu_threads": 4,
+  "interop_threads": 1,
+  "loader_workers": 0,
+  "device": "cpu",
+  "deterministic_algorithms": true,
+  "python": "3.14.4 (main, Aug 20 2026, 10:41:58) [GCC 15.2.0]",
+  "torch_version": "2.15.0+cpu",
+  "numpy_version": "2.5.5",
+  "available_cpus": 12,
+  "cpu_ram_bytes": 7493763072,
+  "external_partitions_sha256": "0cfa317ca16300fb179c15cd2ec9770c872689e612f43c40ec478e7db7e96266",
+  "profile_sha256": "49707b9ac5ab88fca17935085f579a98707f9870700b2f7456fe29bb203b09e1",
+  "readonly_reference_sha256": "938cd9b76695417a99f10807173632aa63e94f474cd2a5f432f7ec0f59acb95f",
+  "corrected_assignment_sha256": "5dbcab0203e172abab2204edbde5ce42bf6d25e7a57b58c2287650a1adf67e94",
+  "source_sha256": {
+    "lstm_secuencias.py": "7e629bbb0a99231621ae9460eb66d4099fd0c483a514fbd090a793f00b1e42f4",
+    "test_ml.py": "000595d6c688dc076abcfc0189ea3f236d2f4a51607f3c9a99b7757d99ffecd2",
+    "cnn_gaf_modelo.py": "82e9942badd784aefe83f2e38e4614df3a2105551b3df46ab4c18544df3d06e1",
+    "verificar_cnn_gaf.py": "35c60b82a5f64975cd3fcb72206c0d7e6540b9d444f40dd5f8b962b022e4d405",
+    "verificar_resultados_ml.py": "210dcdab8ee0d25ba3f0705ae1fdb1064ef3b87a572f126a39f875f2bcc2e600",
+    "generar_informe_ml.py": "2861c765340dcee1e2bbaaf1bd420aaee20f47492dfbdfcbf627b21939ba5bb7",
+    "02_cnn_gaf.py": "f00a380e6ad945ab99da8683a664baca3fde21cfb38c4740f8c3212c5d807c65",
+    "generar_informe_gaf.py": "084ee9e2f458031d4a19c13ace8d160b7f13b21658d27a6bb21870c767705e80",
+    "protocolo_ml.py": "23015536ef3d7638b71011ef3f6e6d85a5db859587ba035f3905d7519998c498",
+    "03_lstm.py": "d63384a94cb81c066598de06c73808a6b336bec7585df4803b377c3f71de0fc8",
+    "gaf_representacion.py": "2f498cd5de905d1f70c7e5b0e9e1e20b143e8f5aee589d2e824d831fc7ce9094",
+    "caracteristicas.py": "df811cae3c2d60932d476fa31cb4316355f376e9e8f0439ead3b2468a54b6479",
+    "01_clasificadores_clasicos.py": "eb23214105051e8cae088763a65d95f62136d26afe10610099d2e5700f21ad9d",
+    "test_lstm.py": "337438d965d092362f71ae27be524ee3081ace23df4a5513fd29a45d993351b1",
+    "test_gaf.py": "70ef2ee51728aed2275b7c5637276087108e782112c5053ac46d7a7014548066"
+  },
+  "forbidden_predictors": [
+    "gyroscope",
+    "subject",
+    "session",
+    "timestamps"
+  ],
+  "CNN_LSTM_trained": false,
+  "hardware_access": false,
+  "C_export_completed": false,
+  "prueba_pc_completed": false,
+  "completed_at": "2026-11-18T19:43:12.809079-03:00",
+  "wall_seconds": 238.47438601799968,
+  "peak_process_rss_mib": 657.98046875,
+  "external_models": 4,
+  "inner_checkpoints": 32
+}

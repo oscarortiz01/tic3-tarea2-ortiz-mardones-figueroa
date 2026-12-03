@@ -1,0 +1,14 @@
+{
+  "status": "verified",
+  "scope": "integridad de esta etapa; auditoría final Parte A todavía pendiente",
+  "models": 6,
+  "internal_subject_folds": 3,
+  "final_ml_preprocessors_fit_all_windows_verified": true,
+  "protected_data_files_unchanged": 346,
+  "historical_files_unchanged": 843,
+  "selected_models_source_hashes_verified": true,
+  "c_source_and_binaries_hashes_verified": true,
+  "numerical_verification_passed": true,
+  "final_cleanup_audit_pending": true,
+  "hardware_contacted": false
+}

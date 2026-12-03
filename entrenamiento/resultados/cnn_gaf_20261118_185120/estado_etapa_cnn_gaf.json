@@ -1,0 +1,28 @@
+{
+  "status": "four_models_completed_pc_only",
+  "dataset_closed": true,
+  "models_completed": [
+    "Naive Bayes",
+    "Random Forest",
+    "SVM",
+    "CNN sobre GAF"
+  ],
+  "models_pending": [
+    "LSTM",
+    "CNN+LSTM"
+  ],
+  "ml_output": "entrenamiento/resultados/ml_20261118_163828",
+  "gaf_output": "entrenamiento/resultados/cnn_gaf_20261118_185120",
+  "gaf_models_external": 4,
+  "gaf_checkpoints_internal": 8,
+  "gaf_predictions_verified": 3202,
+  "gaf_tensors_verified": 9812,
+  "protected_files_unchanged": 346,
+  "previous_ml_artifacts_unchanged": true,
+  "six_model_training_closed": false,
+  "six_model_evaluation_closed": false,
+  "six_model_saving_closed": false,
+  "C_export_prueba_pc_closed": false,
+  "hardware_contacted": false,
+  "B1_B2_started": false
+}

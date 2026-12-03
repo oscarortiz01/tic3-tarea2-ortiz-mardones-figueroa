@@ -1,0 +1,115 @@
+{
+  "accuracy": 0.602803738317757,
+  "precision_macro": 0.49629292554732496,
+  "recall_macro": 0.6137097492152088,
+  "f1_macro": 0.5324095452957602,
+  "f1_weighted": 0.5194930577740132,
+  "class_order": [
+    "caminar",
+    "trotar",
+    "correr",
+    "saltar",
+    "quieto"
+  ],
+  "n_test": 856,
+  "confusion_matrix": [
+    [
+      0,
+      9,
+      0,
+      0,
+      174
+    ],
+    [
+      0,
+      59,
+      86,
+      22,
+      0
+    ],
+    [
+      0,
+      28,
+      130,
+      12,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      154,
+      0
+    ],
+    [
+      0,
+      9,
+      0,
+      0,
+      173
+    ]
+  ],
+  "per_class": {
+    "caminar": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 183.0
+    },
+    "trotar": {
+      "precision": 0.5619047619047619,
+      "recall": 0.3532934131736527,
+      "f1-score": 0.4338235294117647,
+      "support": 167.0
+    },
+    "correr": {
+      "precision": 0.6018518518518519,
+      "recall": 0.7647058823529411,
+      "f1-score": 0.6735751295336787,
+      "support": 170.0
+    },
+    "saltar": {
+      "precision": 0.8191489361702128,
+      "recall": 1.0,
+      "f1-score": 0.9005847953216374,
+      "support": 154.0
+    },
+    "quieto": {
+      "precision": 0.49855907780979825,
+      "recall": 0.9505494505494505,
+      "f1-score": 0.6540642722117203,
+      "support": 182.0
+    },
+    "accuracy": 0.602803738317757,
+    "macro avg": {
+      "precision": 0.49629292554732496,
+      "recall": 0.6137097492152088,
+      "f1-score": 0.5324095452957602,
+      "support": 856.0
+    },
+    "weighted avg": {
+      "precision": 0.4825228953090025,
+      "recall": 0.602803738317757,
+      "f1-score": 0.5194930577740132,
+      "support": 856.0
+    }
+  },
+  "trotar_correr": {
+    "trotar_support": 167,
+    "correr_support": 170,
+    "trotar_predicted_correr": 86,
+    "correr_predicted_trotar": 28,
+    "accuracy_on_these_true_classes": 0.5608308605341247
+  },
+  "model": "svm",
+  "evaluation": "sujeto_S03",
+  "n_train": 1597,
+  "inner_folds": 2,
+  "best_inner_f1": 0.5805019439597459,
+  "best_params": {
+    "model__C": 100.0,
+    "model__gamma": 0.01
+  },
+  "search_and_refit_seconds": 1.9211525360005908,
+  "seed": 20261118
+}

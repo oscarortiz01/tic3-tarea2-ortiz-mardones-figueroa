@@ -1,0 +1,119 @@
+{
+  "accuracy": 0.9785310734463277,
+  "precision_macro": 0.9794316219186685,
+  "recall_macro": 0.9783214537982404,
+  "f1_macro": 0.9784308175617447,
+  "f1_weighted": 0.9785037488202961,
+  "class_order": [
+    "caminar",
+    "trotar",
+    "correr",
+    "saltar",
+    "quieto"
+  ],
+  "n_test": 885,
+  "confusion_matrix": [
+    [
+      178,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      179,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      14,
+      160,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      5,
+      174,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      175
+    ]
+  ],
+  "per_class": {
+    "caminar": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 178.0
+    },
+    "trotar": {
+      "precision": 0.927461139896373,
+      "recall": 1.0,
+      "f1-score": 0.9623655913978495,
+      "support": 179.0
+    },
+    "correr": {
+      "precision": 0.9696969696969697,
+      "recall": 0.9195402298850575,
+      "f1-score": 0.943952802359882,
+      "support": 174.0
+    },
+    "saltar": {
+      "precision": 1.0,
+      "recall": 0.9720670391061452,
+      "f1-score": 0.9858356940509915,
+      "support": 179.0
+    },
+    "quieto": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 175.0
+    },
+    "accuracy": 0.9785310734463277,
+    "macro avg": {
+      "precision": 0.9794316219186685,
+      "recall": 0.9783214537982404,
+      "f1-score": 0.9784308175617447,
+      "support": 885.0
+    },
+    "weighted avg": {
+      "precision": 0.9793704144279362,
+      "recall": 0.9785310734463277,
+      "f1-score": 0.9785037488202961,
+      "support": 885.0
+    }
+  },
+  "trotar_correr": {
+    "trotar_support": 179,
+    "correr_support": 174,
+    "trotar_predicted_correr": 0,
+    "correr_predicted_trotar": 14,
+    "accuracy_on_these_true_classes": 0.9603399433427762
+  },
+  "model": "CNN_GASF",
+  "evaluation": "sujeto_S01",
+  "n_train": 1568,
+  "selected_epochs": 9,
+  "seed": 20261317,
+  "training_seconds": 0.9681438190000335,
+  "inner_best_epochs": [
+    10,
+    8
+  ],
+  "test_clipped_paa_points_per_axis": [
+    0,
+    0,
+    0
+  ]
+}

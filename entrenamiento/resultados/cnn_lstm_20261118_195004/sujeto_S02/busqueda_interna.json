@@ -1,0 +1,79 @@
+{
+  "candidates": [
+    {
+      "candidate": {
+        "id": "h16_lr0.001",
+        "hidden": 16,
+        "learning_rate": 0.001
+      },
+      "mean_validation_f1": 0.7461526802862369,
+      "std_validation_f1": 0.23456710031892436,
+      "fold_scores": [
+        0.9807197806051613,
+        0.5115855799673126
+      ],
+      "best_epochs": [
+        12,
+        4
+      ]
+    },
+    {
+      "candidate": {
+        "id": "h16_lr0.003",
+        "hidden": 16,
+        "learning_rate": 0.003
+      },
+      "mean_validation_f1": 0.9142134763772829,
+      "std_validation_f1": 0.02042191884002481,
+      "fold_scores": [
+        0.9346353952173077,
+        0.893791557537258
+      ],
+      "best_epochs": [
+        4,
+        8
+      ]
+    },
+    {
+      "candidate": {
+        "id": "h32_lr0.001",
+        "hidden": 32,
+        "learning_rate": 0.001
+      },
+      "mean_validation_f1": 0.8880836396838954,
+      "std_validation_f1": 0.023295375764216197,
+      "fold_scores": [
+        0.8647882639196792,
+        0.9113790154481116
+      ],
+      "best_epochs": [
+        4,
+        7
+      ]
+    },
+    {
+      "candidate": {
+        "id": "h32_lr0.003",
+        "hidden": 32,
+        "learning_rate": 0.003
+      },
+      "mean_validation_f1": 0.8707318208096562,
+      "std_validation_f1": 0.00569178367630041,
+      "fold_scores": [
+        0.8764236044859566,
+        0.8650400371333558
+      ],
+      "best_epochs": [
+        9,
+        5
+      ]
+    }
+  ],
+  "selected_candidate": {
+    "id": "h16_lr0.003",
+    "hidden": 16,
+    "learning_rate": 0.003
+  },
+  "selected_epochs": 6,
+  "selection_metric": "mean inner validation F1 macro; no outer test"
+}

@@ -1,0 +1,16 @@
+{
+  "gaf_shape": [
+    856,
+    3,
+    32,
+    32
+  ],
+  "sequence_shape": [
+    856,
+    400,
+    3
+  ],
+  "gaf_sha256": "a679a9b908b3e51005a6f873fcfb4c2ff966cdb68cd6e919ec44abbab1ea35d0",
+  "sequence_sha256": "7f506867add720c97c427d0e059477e46f3e8f8a83cd3dd8fcf4ccfa89a6bb68",
+  "alignment": "same window_indices for both branches"
+}

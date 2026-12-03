@@ -1,0 +1,13 @@
+{
+  "role": "deployment_refit_all_subjects",
+  "candidate": {
+    "id": "cnn_fixed",
+    "hidden": null,
+    "learning_rate": 0.001
+  },
+  "epochs": 16,
+  "seed": 20371118,
+  "windows": 2453,
+  "independent_test_performed": false,
+  "old_metrics_not_transferred": true
+}

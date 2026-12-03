@@ -1,0 +1,11 @@
+{
+  "role": "deployment_refit_all_subjects",
+  "best_params": {
+    "model__C": 0.1,
+    "model__gamma": 0.01
+  },
+  "seed": 20261119,
+  "windows": 2453,
+  "internal_cv_best_f1": 0.6995812663051506,
+  "independent_test_performed": false
+}

@@ -1,0 +1,18 @@
+{
+  "status": "verified_without_retraining",
+  "model_instances_reloaded": 24,
+  "predictions_reproduced": 19212,
+  "real_external_evaluations": 24,
+  "summary_metric_rows": 36,
+  "per_class_rows": 180,
+  "mean_matrices_are_probabilities": true,
+  "pooled_matrices_equal_sum_of_subject_counts": true,
+  "mean_metrics_match_previous_subject_averages": true,
+  "data_files_unchanged": 346,
+  "source_model_files_unchanged": 703,
+  "models_retrained": 0,
+  "deployment_models_created": 0,
+  "external_tests_modified": false,
+  "hardware_access": false,
+  "S02_correr_evidence_sha256": "c7a27c28f98215b02bc21cb5b92deb32a00fa7f4496d69c3679215d58c34292b"
+}

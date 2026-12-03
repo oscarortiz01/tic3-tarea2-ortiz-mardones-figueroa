@@ -1,0 +1,116 @@
+{
+  "accuracy": 0.883177570093458,
+  "precision_macro": 0.8835549742024561,
+  "recall_macro": 0.8810003522367029,
+  "f1_macro": 0.8802926967888606,
+  "f1_weighted": 0.8822770846114417,
+  "class_order": [
+    "caminar",
+    "trotar",
+    "correr",
+    "saltar",
+    "quieto"
+  ],
+  "n_test": 856,
+  "confusion_matrix": [
+    [
+      183,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      103,
+      64,
+      0,
+      0
+    ],
+    [
+      0,
+      36,
+      134,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      154,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      182
+    ]
+  ],
+  "per_class": {
+    "caminar": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 183.0
+    },
+    "trotar": {
+      "precision": 0.7410071942446043,
+      "recall": 0.6167664670658682,
+      "f1-score": 0.673202614379085,
+      "support": 167.0
+    },
+    "correr": {
+      "precision": 0.6767676767676768,
+      "recall": 0.788235294117647,
+      "f1-score": 0.7282608695652174,
+      "support": 170.0
+    },
+    "saltar": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 154.0
+    },
+    "quieto": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 182.0
+    },
+    "accuracy": 0.883177570093458,
+    "macro avg": {
+      "precision": 0.8835549742024561,
+      "recall": 0.8810003522367029,
+      "f1-score": 0.8802926967888606,
+      "support": 856.0
+    },
+    "weighted avg": {
+      "precision": 0.8852788627212079,
+      "recall": 0.883177570093458,
+      "f1-score": 0.8822770846114417,
+      "support": 856.0
+    }
+  },
+  "trotar_correr": {
+    "trotar_support": 167,
+    "correr_support": 170,
+    "trotar_predicted_correr": 64,
+    "correr_predicted_trotar": 36,
+    "accuracy_on_these_true_classes": 0.7032640949554896
+  },
+  "model": "random_forest",
+  "evaluation": "sujeto_S03",
+  "n_train": 1597,
+  "inner_folds": 2,
+  "best_inner_f1": 0.7565346366983665,
+  "best_params": {
+    "model__max_depth": null,
+    "model__max_features": "sqrt",
+    "model__min_samples_leaf": 3
+  },
+  "search_and_refit_seconds": 4.191226396000275,
+  "seed": 20261118
+}

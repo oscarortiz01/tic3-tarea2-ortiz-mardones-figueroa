@@ -1,0 +1,116 @@
+{
+  "accuracy": 0.9706214689265537,
+  "precision_macro": 0.9715158045977011,
+  "recall_macro": 0.9705323315995633,
+  "f1_macro": 0.9705131531269405,
+  "f1_weighted": 0.9706020737480257,
+  "class_order": [
+    "caminar",
+    "trotar",
+    "correr",
+    "saltar",
+    "quieto"
+  ],
+  "n_test": 885,
+  "confusion_matrix": [
+    [
+      178,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      179,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      13,
+      161,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      13,
+      166,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      175
+    ]
+  ],
+  "per_class": {
+    "caminar": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 178.0
+    },
+    "trotar": {
+      "precision": 0.9322916666666666,
+      "recall": 1.0,
+      "f1-score": 0.9649595687331537,
+      "support": 179.0
+    },
+    "correr": {
+      "precision": 0.9252873563218391,
+      "recall": 0.9252873563218391,
+      "f1-score": 0.9252873563218391,
+      "support": 174.0
+    },
+    "saltar": {
+      "precision": 1.0,
+      "recall": 0.9273743016759777,
+      "f1-score": 0.9623188405797102,
+      "support": 179.0
+    },
+    "quieto": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 175.0
+    },
+    "accuracy": 0.9706214689265537,
+    "macro avg": {
+      "precision": 0.9715158045977011,
+      "recall": 0.9705323315995633,
+      "f1-score": 0.9705131531269405,
+      "support": 885.0
+    },
+    "weighted avg": {
+      "precision": 0.9716160546139359,
+      "recall": 0.9706214689265537,
+      "f1-score": 0.9706020737480257,
+      "support": 885.0
+    }
+  },
+  "trotar_correr": {
+    "trotar_support": 179,
+    "correr_support": 174,
+    "trotar_predicted_correr": 0,
+    "correr_predicted_trotar": 13,
+    "accuracy_on_these_true_classes": 0.9631728045325779
+  },
+  "model": "CNN+LSTM",
+  "evaluation": "sujeto_S01",
+  "n_train": 1568,
+  "selected_candidate": {
+    "id": "h32_lr0.001",
+    "hidden": 32,
+    "learning_rate": 0.001
+  },
+  "selected_epochs": 12,
+  "best_inner_f1": 0.8202094789914286,
+  "seed": 20281117,
+  "training_seconds": 15.33209282200005
+}

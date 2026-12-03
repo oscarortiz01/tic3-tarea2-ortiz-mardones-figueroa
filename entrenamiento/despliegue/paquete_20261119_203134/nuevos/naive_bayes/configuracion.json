@@ -1,0 +1,10 @@
+{
+  "role": "deployment_refit_all_subjects",
+  "best_params": {
+    "model__var_smoothing": 0.001
+  },
+  "seed": 20261119,
+  "windows": 2453,
+  "internal_cv_best_f1": 0.7053523673395712,
+  "independent_test_performed": false
+}

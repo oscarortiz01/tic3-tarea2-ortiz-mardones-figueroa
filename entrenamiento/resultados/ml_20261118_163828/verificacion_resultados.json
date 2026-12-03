@@ -1,0 +1,16 @@
+{
+  "status": "verified",
+  "models_reloaded": 12,
+  "predictions_reproduced": 9606,
+  "protected_files_unchanged": 346,
+  "all_scalers_match_training_only": true,
+  "fixed_outer_partitions_unchanged": true,
+  "inner_partitions_exclude_outer_test": true,
+  "input_columns": [
+    "ax",
+    "ay",
+    "az"
+  ],
+  "hardware_access": false,
+  "dl_training": false
+}

@@ -1,0 +1,83 @@
+{
+  "created_at": "2026-11-19T20:31:34.000743-03:00",
+  "scope": "RF7 del enunciado corregido: script 05, C y equivalencia Python/C con prueba_pc en PC; seis modelos exactos solicitados, sin variantes mini.",
+  "package_comparison": {
+    "primary": "Media aritmética del F1 macro de los seis algoritmos, mismo peso 1/6",
+    "minimum_absolute_advantage": 0.03,
+    "confidence": "Intervalo percentil pareado 95% de delta nuevo-azar; 2000 remuestreos estratificados por clase de sesiones completas, semilla 20261119.",
+    "support": {
+      "classes": [
+        "caminar",
+        "trotar",
+        "correr",
+        "saltar",
+        "quieto"
+      ],
+      "minimum_original_nonoverlapping_windows_per_class": 20,
+      "minimum_verified_subjects": 2,
+      "minimum_windows_per_subject_per_class": 10,
+      "minimum_sessions_per_class": 2,
+      "rationale": "Al menos 40 s no solapados/clase, distribuidos en dos personas verificadas; evita decidir por una clase o persona insuficientemente representada. Solo criterio de selección de paquete, no mínimo del dataset."
+    },
+    "provenance": "Identidad y actividad verificadas, calidad/continuidad/rango, sin uso anterior de ninguna ventana por ambos paquetes en fit/selección/calibración; antiguas pruebas no admisibles.",
+    "decision": "nuevo si delta>=0.03 y límite inferior>0; azar si delta<=-0.03 y límite superior<0; sin datos adecuados, empate o evidencia insuficiente: los seis nuevos. Nunca mezclar algoritmos de grupos distintos.",
+    "subsequent_use": "Si se utiliza, es conjunto de comparación/selección y deja de ser una prueba final independiente del ganador."
+  },
+  "final_training": {
+    "dataset": "dataset_preparado/parte_a_20261118",
+    "subjects": [
+      "S01",
+      "S02",
+      "S03"
+    ],
+    "windows": 2453,
+    "grouped_validation": "LOSO interno de tres folds sobre TODO el conjunto de entrenamiento, ninguno es test externo final.",
+    "configurations": "Rejillas preexistentes fijadas en código, sin leer métricas antiguas para elegir. CNN: arquitectura/LR fijos y épocas CV; LSTM/fusión: ancho16/32 x LR0.001/0.003; ML: rejillas iniciales.",
+    "metric": "F1 macro interno; refit final en todas las ventanas, épocas DL=ceil(mediana de mejores épocas internas)."
+  },
+  "numerical_equivalence": {
+    "real_inputs": "Todas las 2453 ventanas reales del snapshot, sin modificar; uso de verificación numérica, no evaluación independiente.",
+    "exact_class_matches_required": true,
+    "tolerances": {
+      "features": {
+        "atol": 1e-08,
+        "rtol": 1e-08
+      },
+      "ml_scaled": {
+        "atol": 1e-07,
+        "rtol": 1e-08
+      },
+      "ml_scores": {
+        "atol": 1e-08,
+        "rtol": 1e-07
+      },
+      "svm_pairwise": {
+        "atol": 1e-07,
+        "rtol": 1e-07
+      },
+      "float32_preprocessing": {
+        "atol": 2e-06,
+        "rtol": 2e-06
+      },
+      "neural_logits": {
+        "atol": 0.0005,
+        "rtol": 5e-05
+      },
+      "neural_probabilities": {
+        "atol": 5e-05,
+        "rtol": 5e-05
+      }
+    },
+    "rationale": "Double para FFT/estadísticos/ML: redondeo de libm/orden de suma. Float32 para GASF, conv y recurrente: sumas largas y 400 pasos difieren por backend. Se exigen además clases idénticas en TODOS los casos reales; tolerancias no convierten discrepancias de clase en aprobadas.",
+    "hardware": "Solo GCC/CPU PC, no Raspberry ni ESP32.",
+    "equivalence_not_classification": true
+  },
+  "read_only": [
+    "sensores/",
+    "dataset_revisado/",
+    "dataset_preparado/",
+    "entrenamiento/resultados/",
+    "../ML_TIC3",
+    "Tarea 1"
+  ]
+}

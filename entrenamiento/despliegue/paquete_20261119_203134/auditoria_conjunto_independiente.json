@@ -1,0 +1,1457 @@
+{
+  "status": "no_adequate_independent_labeled_set",
+  "records": [
+    {
+      "session": "20261111_172232_9c15de3f9b",
+      "kind": "piloto",
+      "subject": "S01",
+      "activity": "caminar",
+      "review": "pending",
+      "original_files_sha256": {
+        "eventos.jsonl": "8f950dbcc1851b4a361dc2ebcb60bdb099ef690900c8d214fbce3f3f0e63e4fa",
+        "raw.csv": "bfe87b4de28d81c00d04b9747155bd694fc5eed5eb946027a743e5554eec9688",
+        "data.csv": "79ce392a43b7c6a4b6578590f2d4cc6e93753245b98b12dd5673e10687dc65c0",
+        "metadata.json": "862abd84c20cf367bee531201e0537dc737989e101a1c7792752c9094b955af3"
+      },
+      "raw_data_physical_fields_match": true,
+      "metadata_match": true,
+      "sensor_real": true,
+      "hz": 200,
+      "range_g": 8,
+      "protocol": "TCP",
+      "raw_rows": 3696,
+      "recorded_s": 19.106002,
+      "candidate_s": 14.179442000000558,
+      "candidate_nonoverlap_windows": 1,
+      "excluded_range_rows": 0,
+      "previous_numeric_model_use": false,
+      "blocking_reasons": [
+        "Identidad/actividad/transiciones no cuentan con revisión aprobada; no se inventa confirmación."
+      ]
+    },
+    {
+      "session": "20261117_120338_af26a88752",
+      "kind": "piloto",
+      "subject": "S03",
+      "activity": "caminar",
+      "review": "pending",
+      "original_files_sha256": {
+        "eventos.jsonl": "6b4df79d43214a95ed0e22742a1d75909bab297ae5675450a1e0db498940890e",
+        "raw.csv": "a524c46c45c5036692143337d4af14755505337e051fb4ff5cb51098e6baaa79",
+        "data.csv": "a1fd01308db153b42499621b0644b4e07c1f9a59c6de305ad024b2e96d0c6200",
+        "metadata.json": "53a71589a6c16474eb5a7a5a9c12e2fdcece58b5b754216b1ade22462ae9aa07"
+      },
+      "raw_data_physical_fields_match": true,
+      "metadata_match": true,
+      "sensor_real": true,
+      "hz": 200,
+      "range_g": 8,
+      "protocol": "TCP",
+      "raw_rows": 70,
+      "recorded_s": 0.345248,
+      "candidate_s": 0.0,
+      "candidate_nonoverlap_windows": 0,
+      "excluded_range_rows": 0,
+      "previous_numeric_model_use": false,
+      "blocking_reasons": [
+        "Identidad/actividad/transiciones no cuentan con revisión aprobada; no se inventa confirmación.",
+        "Cierre de transporte no confirmado; requiere recuperación verificada antes de acreditar datos."
+      ]
+    },
+    {
+      "session": "20261117_120459_76f330218e",
+      "kind": "piloto",
+      "subject": "S03",
+      "activity": "caminar",
+      "review": "pending",
+      "original_files_sha256": {
+        "eventos.jsonl": "8f6d341e89bb03cbbdcaa567208bf17111e57cdce656b0635fb59d9041461065",
+        "raw.csv": "87dd166ca9d206a1134ca3227c8c5826e4bd49fd51803264dfe2d20176d6a754",
+        "data.csv": "5a80d0014719670767a778d0b43aa258e1a83c107392ed7e6a9b3412d0574a1a",
+        "metadata.json": "15bce7501b3f0887700512f678d4af0af6589c012c83f1d5b06b74b73cdad200"
+      },
+      "raw_data_physical_fields_match": true,
+      "metadata_match": true,
+      "sensor_real": true,
+      "hz": 200,
+      "range_g": 8,
+      "protocol": "TCP",
+      "raw_rows": 0,
+      "recorded_s": 0,
+      "candidate_s": 0,
+      "candidate_nonoverlap_windows": 0,
+      "excluded_range_rows": 0,
+      "previous_numeric_model_use": false,
+      "blocking_reasons": [
+        "Identidad/actividad/transiciones no cuentan con revisión aprobada; no se inventa confirmación.",
+        "Cierre de transporte no confirmado; requiere recuperación verificada antes de acreditar datos."
+      ]
+    },
+    {
+      "session": "20261117_121336_e1d58ff289",
+      "kind": "piloto",
+      "subject": "S01",
+      "activity": "caminar",
+      "review": "pending",
+      "original_files_sha256": {
+        "eventos.jsonl": "68fc99bd17324abaf6f821e0ed1129dada86cc9a310431ad9b8d5a77c585ac47",
+        "raw.csv": "6355f0ef60b422061b3262ef1716751c26b4c88840214afa16931307b71e8fdd",
+        "data.csv": "9cf13ddb18f3701631535bd08d908d1fd4df23b6a47cf4690f422e0edfedea7b",
+        "metadata.json": "7ff6d0971835a0bea5c3304e423f3aff47348fb5d7d598b30214e4bb11385032"
+      },
+      "raw_data_physical_fields_match": true,
+      "metadata_match": true,
+      "sensor_real": true,
+      "hz": 200,
+      "range_g": 8,
+      "protocol": "TCP",
+      "raw_rows": 3821,
+      "recorded_s": 19.110156,
+      "candidate_s": 15.023490000000555,
+      "candidate_nonoverlap_windows": 3,
+      "excluded_range_rows": 0,
+      "previous_numeric_model_use": false,
+      "blocking_reasons": [
+        "Identidad/actividad/transiciones no cuentan con revisión aprobada; no se inventa confirmación."
+      ]
+    },
+    {
+      "session": "20261117_122119_5c54ec7ab7",
+      "kind": "piloto",
+      "subject": "S03",
+      "activity": "caminar",
+      "review": "pending",
+      "original_files_sha256": {
+        "eventos.jsonl": "e3e9bfebcc7f4f6e1dc45ed9175c0e1c36fb7e770c998fdd9e83bcdae03b2d70",
+        "raw.csv": "a3814b897f677e5004e31e14c2c086831c1e58c9d7a22d7b69afdc6c41d398eb",
+        "data.csv": "d0f1eecadf2c47cd5d98b12e0004791906e6757d6ba585dad8c5b4cd76b65db8",
+        "metadata.json": "6b982740b99598115743b31185fc2b3c20cf4272fcda89d8f6fe016e5541b5f7"
+      },
+      "raw_data_physical_fields_match": true,
+      "metadata_match": true,
+      "sensor_real": true,
+      "hz": 200,
+      "range_g": 8,
+      "protocol": "TCP",
+      "raw_rows": 3817,
+      "recorded_s": 19.110693,
+      "candidate_s": 14.953275000000502,
+      "candidate_nonoverlap_windows": 0,
+      "excluded_range_rows": 0,
+      "previous_numeric_model_use": false,
+      "blocking_reasons": [
+        "Identidad/actividad/transiciones no cuentan con revisión aprobada; no se inventa confirmación."
+      ]
+    },
+    {
+      "session": "20261117_124702_820a3da870",
+      "kind": "piloto",
+      "subject": "S01",
+      "activity": "quieto",
+      "review": "pending",
+      "original_files_sha256": {
+        "eventos.jsonl": "4b9f7e364eaaa55da9e400af8c7253402c50950443eb3a370b5accf209e56abd",
+        "raw.csv": "8571007b4ad7e8f76b71599002217f97cbf6e52b8a99e0f308d357877786811e",
+        "data.csv": "d9b1517bacc3c3a90b3f64e9adc151d9cd492032a47e0c63b4b02428be612bee",
+        "metadata.json": "536f99ceeb7eb3bd29e09e2c06a9b383aabf14125a24d6e7ec7705e53cb3176e"
+      },
+      "raw_data_physical_fields_match": true,
+      "metadata_match": true,
+      "sensor_real": true,
+      "hz": 200,
+      "range_g": 8,
+      "protocol": "TCP",
+      "raw_rows": 3819,
+      "recorded_s": 19.109849,
+      "candidate_s": 14.871521000000492,
+      "candidate_nonoverlap_windows": 0,
+      "excluded_range_rows": 0,
+      "previous_numeric_model_use": false,
+      "blocking_reasons": [
+        "Identidad/actividad/transiciones no cuentan con revisión aprobada; no se inventa confirmación."
+      ]
+    },
+    {
+      "session": "20261117_124818_f8d6328d05",
+      "kind": "piloto",
+      "subject": "S01",
+      "activity": "caminar",
+      "review": "pending",
+      "original_files_sha256": {
+        "eventos.jsonl": "8c51fd9171714d04c48e7d0ec986e5677cf2c36511cb84b4ca21a51f0985f5ae",
+        "raw.csv": "e61dbd9ee3ebfa6a1d0848b1204083fd4f3e3d26e53c314a351d972f9a111ba3",
+        "data.csv": "227052d4b471d55fd356222e94973ead594c018cdc1591a4f891c84a5ed598e8",
+        "metadata.json": "1926b5b2806b16aebcf69fa1692b08120c129a1915dd110ae55a9f8e87ec3ab2"
+      },
+      "raw_data_physical_fields_match": true,
+      "metadata_match": true,
+      "sensor_real": true,
+      "hz": 200,
+      "range_g": 8,
+      "protocol": "TCP",
+      "raw_rows": 3821,
+      "recorded_s": 19.108335,
+      "candidate_s": 14.915318000000358,
+      "candidate_nonoverlap_windows": 0,
+      "excluded_range_rows": 0,
+      "previous_numeric_model_use": false,
+      "blocking_reasons": [
+        "Identidad/actividad/transiciones no cuentan con revisión aprobada; no se inventa confirmación."
+      ]
+    },
+    {
+      "session": "20261117_130824_495b799a90",
+      "kind": "comparacion",
+      "subject": "S01",
+      "activity": "caminar",
+      "review": "pending",
+      "original_files_sha256": {
+        "eventos.jsonl": "eb36c31cc0b70f229581f01f2f06bd50e4d90d4b414fc392cc291e07bbb7da5c",
+        "raw.csv": "4e0f6dd4220cc886cc6446e548d4212b9afd55f758ab0c6b3d02c200f5644751",
+        "data.csv": "576775c09a5c61b873d8f647c15bd571dd4e06a9d2352545178fa5795c8e549c",
+        "metadata.json": "4149e1f460200ea0db7791cea53fbb3f788bc41ad5058421992fff4446fe5563"
+      },
+      "raw_data_physical_fields_match": true,
+      "metadata_match": true,
+      "sensor_real": true,
+      "hz": 200,
+      "range_g": 8,
+      "protocol": "TCP",
+      "raw_rows": 6817,
+      "recorded_s": 34.101446,
+      "candidate_s": 29.78778999999893,
+      "candidate_nonoverlap_windows": 3,
+      "excluded_range_rows": 0,
+      "previous_numeric_model_use": false,
+      "blocking_reasons": [
+        "Identidad/actividad/transiciones no cuentan con revisión aprobada; no se inventa confirmación.",
+        "Usada para comparar/elegir transporte; no se certifica ausencia de todo uso previo de selección."
+      ]
+    },
+    {
+      "session": "20261117_130925_2ebdbe674d",
+      "kind": "comparacion",
+      "subject": "S01",
+      "activity": "trotar",
+      "review": "pending",
+      "original_files_sha256": {
+        "eventos.jsonl": "db06f9ef1f24f263b27c8c5ddd4505647f8d60e4ae403913692460003bfb69a5",
+        "raw.csv": "885dc6dc3236b7d3d721bb852c42dddaca36682d3f79f115b6f51f9103b9c03b",
+        "data.csv": "2459dd3fc4d096927586bd1c0a71f44e5f01f2f5da5716fb556676213704f524",
+        "metadata.json": "11bf880eacb633fe629e8296ab6d331f167a81876014cc8fd65b0eddf36c3ea6"
+      },
+      "raw_data_physical_fields_match": true,
+      "metadata_match": true,
+      "sensor_real": true,
+      "hz": 200,
+      "range_g": 8,
+      "protocol": "TCP",
+      "raw_rows": 6818,
+      "recorded_s": 34.10293,
+      "candidate_s": 29.845449999999474,
+      "candidate_nonoverlap_windows": 5,
+      "excluded_range_rows": 0,
+      "previous_numeric_model_use": false,
+      "blocking_reasons": [
+        "Identidad/actividad/transiciones no cuentan con revisión aprobada; no se inventa confirmación.",
+        "Usada para comparar/elegir transporte; no se certifica ausencia de todo uso previo de selección."
+      ]
+    },
+    {
+      "session": "20261117_131031_da7304e72e",
+      "kind": "comparacion",
+      "subject": "S01",
+      "activity": "correr",
+      "review": "pending",
+      "original_files_sha256": {
+        "eventos.jsonl": "51bdc21a66125345fafefc9bdae7d672ffddaa48f3108e0fa09ec0e6b0e3fe43",
+        "raw.csv": "08fd7659ce4ba7e723c8f97a3e4e8fbeb17ee7b3d1382255e65c4e8a95d1c511",
+        "data.csv": "374adb72254b2c0a009b5e2d2e47c86fa907390fc711dd7e235ba276bac778ce",
+        "metadata.json": "6503538744db230f9dfb571d986fd44077f2869db4600f4f88710fb51d726181"
+      },
+      "raw_data_physical_fields_match": true,
+      "metadata_match": true,
+      "sensor_real": true,
+      "hz": 200,
+      "range_g": 8,
+      "protocol": "TCP",
+      "raw_rows": 6816,
+      "recorded_s": 34.103032,
+      "candidate_s": 29.7666569999991,
+      "candidate_nonoverlap_windows": 2,
+      "excluded_range_rows": 0,
+      "previous_numeric_model_use": false,
+      "blocking_reasons": [
+        "Identidad/actividad/transiciones no cuentan con revisión aprobada; no se inventa confirmación.",
+        "Usada para comparar/elegir transporte; no se certifica ausencia de todo uso previo de selección."
+      ]
+    },
+    {
+      "session": "20261117_131133_c86d096453",
+      "kind": "comparacion",
+      "subject": "S01",
+      "activity": "saltar",
+      "review": "pending",
+      "original_files_sha256": {
+        "eventos.jsonl": "897667101dd88ee80ac1c1455426da88c3dc5c69cba6cedbb6d09adf1292ec99",
+        "raw.csv": "b404bf7650b59e21351bc7cd975940e94f7cf624d392cea9cb6950b72f87c54b",
+        "data.csv": "204adc75bb888b7ec8446f69454c990e6e8600086e5676034319c52dfd6acaf5",
+        "metadata.json": "fd26f033ee136e632378c7b0fc9c819223125e97035ea211b821aab30db43086"
+      },
+      "raw_data_physical_fields_match": true,
+      "metadata_match": true,
+      "sensor_real": true,
+      "hz": 200,
+      "range_g": 8,
+      "protocol": "TCP",
+      "raw_rows": 6817,
+      "recorded_s": 34.104509,
+      "candidate_s": 29.840888999999052,
+      "candidate_nonoverlap_windows": 5,
+      "excluded_range_rows": 0,
+      "previous_numeric_model_use": false,
+      "blocking_reasons": [
+        "Identidad/actividad/transiciones no cuentan con revisión aprobada; no se inventa confirmación.",
+        "Usada para comparar/elegir transporte; no se certifica ausencia de todo uso previo de selección."
+      ]
+    },
+    {
+      "session": "20261117_131227_6a4d2e4bde",
+      "kind": "comparacion",
+      "subject": "S01",
+      "activity": "quieto",
+      "review": "pending",
+      "original_files_sha256": {
+        "eventos.jsonl": "b74a88f07323fa50c836f39f450106e270fee6cea2201c5e45c8bfd01fc7562e",
+        "raw.csv": "0f0c69ece582ba1c1752b49fa0789b5f6d00b547a5dbf41f7f3e8776853a9ec1",
+        "data.csv": "706f1aec56470403ffb3eb0e8412f7166054cdc1a72a9f085c1c0b58027aa918",
+        "metadata.json": "f03db9675a618d5bd6da961230ba14995137cfb3e236ae4963166f66389029eb"
+      },
+      "raw_data_physical_fields_match": true,
+      "metadata_match": true,
+      "sensor_real": true,
+      "hz": 200,
+      "range_g": 8,
+      "protocol": "TCP",
+      "raw_rows": 6818,
+      "recorded_s": 34.103485,
+      "candidate_s": 29.68178899999934,
+      "candidate_nonoverlap_windows": 2,
+      "excluded_range_rows": 0,
+      "previous_numeric_model_use": false,
+      "blocking_reasons": [
+        "Identidad/actividad/transiciones no cuentan con revisión aprobada; no se inventa confirmación.",
+        "Usada para comparar/elegir transporte; no se certifica ausencia de todo uso previo de selección."
+      ]
+    },
+    {
+      "session": "20261117_131337_6513b5b680",
+      "kind": "comparacion",
+      "subject": "S01",
+      "activity": "caminar",
+      "review": "pending",
+      "original_files_sha256": {
+        "eventos.jsonl": "86199b68b04c0d2007397fdc0f7cf274494e4a20ce338ac682d555c17df86282",
+        "raw.csv": "39721f2e7d8ab940140eb873b7a5d9301a4189e6458bde56e32594e102bbe7e5",
+        "data.csv": "b942abb5e9eddb077e74d3b2c51afe22b6435b0176682dfb337fbcdf47d01e53",
+        "metadata.json": "30692183459070ec552ce306b10744e204e13d490980174732c14e6938e4898e"
+      },
+      "raw_data_physical_fields_match": true,
+      "metadata_match": true,
+      "sensor_real": true,
+      "hz": 200,
+      "range_g": 8,
+      "protocol": "UDP",
+      "raw_rows": 6821,
+      "recorded_s": 34.10182,
+      "candidate_s": 30.095348999999008,
+      "candidate_nonoverlap_windows": 15,
+      "excluded_range_rows": 0,
+      "previous_numeric_model_use": false,
+      "blocking_reasons": [
+        "Identidad/actividad/transiciones no cuentan con revisión aprobada; no se inventa confirmación.",
+        "Usada para comparar/elegir transporte; no se certifica ausencia de todo uso previo de selección."
+      ]
+    },
+    {
+      "session": "20261117_131427_d82a8b2080",
+      "kind": "comparacion",
+      "subject": "S01",
+      "activity": "trotar",
+      "review": "pending",
+      "original_files_sha256": {
+        "eventos.jsonl": "2536b11e5a8c531ea0358c91942fee26442ac8dd46264956d500d4518b924310",
+        "raw.csv": "e56baeac8afff3ecab648d176a01c0ca73e244c73dd2e0957d10e59ea9320754",
+        "data.csv": "18816f31eb2aea4bcbc157d1b008eb9935dbe6e56d8be35b163256ab425ca2fe",
+        "metadata.json": "7ae4854adc40af4d550edb897958c4085f2df9940e614d545e3d3b853cd5b34e"
+      },
+      "raw_data_physical_fields_match": true,
+      "metadata_match": true,
+      "sensor_real": true,
+      "hz": 200,
+      "range_g": 8,
+      "protocol": "UDP",
+      "raw_rows": 6821,
+      "recorded_s": 34.103696,
+      "candidate_s": 30.10068399999904,
+      "candidate_nonoverlap_windows": 15,
+      "excluded_range_rows": 0,
+      "previous_numeric_model_use": false,
+      "blocking_reasons": [
+        "Identidad/actividad/transiciones no cuentan con revisión aprobada; no se inventa confirmación.",
+        "Usada para comparar/elegir transporte; no se certifica ausencia de todo uso previo de selección."
+      ]
+    },
+    {
+      "session": "20261117_131521_69b89a33cd",
+      "kind": "comparacion",
+      "subject": "S01",
+      "activity": "correr",
+      "review": "pending",
+      "original_files_sha256": {
+        "eventos.jsonl": "48d84effabf3944ffd58ee298eed943d7ba9637828c5384591cb1abdeeaa9176",
+        "raw.csv": "78acbc47647972a935cee4ad7dc9db54a23df7b3a78ef71f143fe8d315c9a047",
+        "data.csv": "8926719865b5008e78c1b590ac96e97e193fef1c5285d8bc05e1c86cdc9fc3df",
+        "metadata.json": "c4a2750a76660ad88c95eee7240c049ad5d4abdec537d4148c67386b32da3cb1"
+      },
+      "raw_data_physical_fields_match": true,
+      "metadata_match": true,
+      "sensor_real": true,
+      "hz": 200,
+      "range_g": 8,
+      "protocol": "UDP",
+      "raw_rows": 6821,
+      "recorded_s": 34.103127,
+      "candidate_s": 30.08025499999885,
+      "candidate_nonoverlap_windows": 14,
+      "excluded_range_rows": 1,
+      "previous_numeric_model_use": false,
+      "blocking_reasons": [
+        "Identidad/actividad/transiciones no cuentan con revisión aprobada; no se inventa confirmación.",
+        "Usada para comparar/elegir transporte; no se certifica ausencia de todo uso previo de selección."
+      ]
+    },
+    {
+      "session": "20261117_131611_105108cfc8",
+      "kind": "comparacion",
+      "subject": "S01",
+      "activity": "quieto",
+      "review": "pending",
+      "original_files_sha256": {
+        "eventos.jsonl": "dd03e62b63e095549a2e14133a7245d6c7362d3652cbe4bc60a358d47315b8be",
+        "raw.csv": "a4174db929ed3f92f5114388540bd77719ab2c754372d80ebfc75e85901be644",
+        "data.csv": "285bb948aa0ed1dd5d57115895a47e26cb03104d09e4166e3e6d3ec8c130946a",
+        "metadata.json": "912be0834bd190e9966aec75dfdf5d462b35dad08233374dc059f57af60c9076"
+      },
+      "raw_data_physical_fields_match": true,
+      "metadata_match": true,
+      "sensor_real": true,
+      "hz": 200,
+      "range_g": 8,
+      "protocol": "UDP",
+      "raw_rows": 6821,
+      "recorded_s": 34.102367,
+      "candidate_s": 30.10025199999896,
+      "candidate_nonoverlap_windows": 15,
+      "excluded_range_rows": 0,
+      "previous_numeric_model_use": false,
+      "blocking_reasons": [
+        "Identidad/actividad/transiciones no cuentan con revisión aprobada; no se inventa confirmación.",
+        "Usada para comparar/elegir transporte; no se certifica ausencia de todo uso previo de selección."
+      ]
+    },
+    {
+      "session": "20261117_131742_e8f8378152",
+      "kind": "comparacion",
+      "subject": "S01",
+      "activity": "saltar",
+      "review": "pending",
+      "original_files_sha256": {
+        "eventos.jsonl": "ce5a48db65ebb8b7cd75028903d334110a7e980d8a1dd2fc4cdade63604e56d7",
+        "raw.csv": "117c1f9ca7420977cb1cf898e94250cb82da4997cc56ffb0772e45f6bad50f16",
+        "data.csv": "ab0b9ae3992261022359d4062595e70da20c6312b567508abe3183b250fa00ed",
+        "metadata.json": "7ee936b8674af1ceff9d27192e48fb8dfaff591ae5d8b505342ce55919394aeb"
+      },
+      "raw_data_physical_fields_match": true,
+      "metadata_match": true,
+      "sensor_real": true,
+      "hz": 200,
+      "range_g": 8,
+      "protocol": "UDP",
+      "raw_rows": 6821,
+      "recorded_s": 34.102564,
+      "candidate_s": 30.100338999998886,
+      "candidate_nonoverlap_windows": 15,
+      "excluded_range_rows": 0,
+      "previous_numeric_model_use": false,
+      "blocking_reasons": [
+        "Identidad/actividad/transiciones no cuentan con revisión aprobada; no se inventa confirmación.",
+        "Usada para comparar/elegir transporte; no se certifica ausencia de todo uso previo de selección."
+      ]
+    },
+    {
+      "session": "20261117_132825_23da59de56",
+      "kind": "dataset",
+      "subject": "S03",
+      "activity": "caminar",
+      "review": "pending",
+      "original_files_sha256": {
+        "eventos.jsonl": "f3fbe9560f05696c465f4dbb38bed2149d538668d68f23c7574e343463db32ea",
+        "raw.csv": "02cb068c6fb4fa8f754b178658d649f02c8bd442d225a256353b99a0ab430101",
+        "data.csv": "d9b8071be67b49ec6dc5cc2494d947184fc9d34ed9e542d86cbd7fbdcb4132ca",
+        "metadata.json": "9ad3933e79f78eeee2f7b1c8178d15f2cbb7542397b427f6df9529c89b81a388"
+      },
+      "raw_data_physical_fields_match": true,
+      "metadata_match": true,
+      "sensor_real": true,
+      "hz": 200,
+      "range_g": 8,
+      "protocol": "UDP",
+      "raw_rows": 36801,
+      "recorded_s": 184.101276,
+      "candidate_s": 179.97361599994449,
+      "candidate_nonoverlap_windows": 89,
+      "excluded_range_rows": 0,
+      "previous_numeric_model_use": true,
+      "blocking_reasons": [
+        "Incluida en snapshot: usada en evaluaciones y ahora entrenamiento final; no independiente.",
+        "Identidad/actividad/transiciones no cuentan con revisión aprobada; no se inventa confirmación."
+      ]
+    },
+    {
+      "session": "20261117_133354_7ced4379ae",
+      "kind": "dataset",
+      "subject": "S03",
+      "activity": "correr",
+      "review": "pending",
+      "original_files_sha256": {
+        "eventos.jsonl": "dd94af630ffffd233d263a8fa2d3fb3aa86cdf09ec92ba7f182f05cebc76afbb",
+        "raw.csv": "a1dc59507565f10743d9b719595db068183b20d8c0206f1c9e3da52d14c7c4ab",
+        "data.csv": "5b793d6b467b65b93a9d00c8591629f2b1607fbb95abef38f823d90952f607b5",
+        "metadata.json": "c4d3b0e2f4b8b3aa82727f7da56547936df8af506d5ad137706a07704dfd8f49"
+      },
+      "raw_data_physical_fields_match": true,
+      "metadata_match": true,
+      "sensor_real": true,
+      "hz": 200,
+      "range_g": 8,
+      "protocol": "UDP",
+      "raw_rows": 6821,
+      "recorded_s": 34.101428,
+      "candidate_s": 30.095451999999,
+      "candidate_nonoverlap_windows": 15,
+      "excluded_range_rows": 0,
+      "previous_numeric_model_use": true,
+      "blocking_reasons": [
+        "Incluida en snapshot: usada en evaluaciones y ahora entrenamiento final; no independiente.",
+        "Identidad/actividad/transiciones no cuentan con revisión aprobada; no se inventa confirmación."
+      ]
+    },
+    {
+      "session": "20261117_133516_d3f9578a70",
+      "kind": "dataset",
+      "subject": "S03",
+      "activity": "correr",
+      "review": "pending",
+      "original_files_sha256": {
+        "eventos.jsonl": "22c8d3025c02501bfb8bdf7d24bda51c51b6aea971f89bf4372650c1143f3eef",
+        "raw.csv": "eddbca0cb50272835800bdadf80e9fbb84fbd527a647f5659b8fb33fb029137e",
+        "data.csv": "7030bdcae62586c26bfd374f699def3121f37b9074bb0ccdbfd05fca4ca6040e",
+        "metadata.json": "c05bb9f327466960c9549e5162ff74e67f0488b1a37d626a98b26497bf50a14e"
+      },
+      "raw_data_physical_fields_match": true,
+      "metadata_match": true,
+      "sensor_real": true,
+      "hz": 200,
+      "range_g": 8,
+      "protocol": "UDP",
+      "raw_rows": 6811,
+      "recorded_s": 34.102019,
+      "candidate_s": 30.03309099999897,
+      "candidate_nonoverlap_windows": 14,
+      "excluded_range_rows": 0,
+      "previous_numeric_model_use": true,
+      "blocking_reasons": [
+        "Incluida en snapshot: usada en evaluaciones y ahora entrenamiento final; no independiente.",
+        "Identidad/actividad/transiciones no cuentan con revisión aprobada; no se inventa confirmación."
+      ]
+    },
+    {
+      "session": "20261117_133642_3644f2ea96",
+      "kind": "dataset",
+      "subject": "S03",
+      "activity": "correr",
+      "review": "pending",
+      "original_files_sha256": {
+        "eventos.jsonl": "6c9fdd4443eab55f7ac83ecb67f56d76da8c93952b7472c47f354d273cc80b1e",
+        "raw.csv": "0ab5874c1715d031d14b5d1950db6f0c1d207a20cc1af8de59a6a0f2092e42b0",
+        "data.csv": "bf37caf9d4c29f53ff912799d85d1d34814e379e436d50ca2473d328ec4cb937",
+        "metadata.json": "195a79611c8482b10209bd0cd21ffe878590c0f00b4ee7269a4b1b6cea48bd07"
+      },
+      "raw_data_physical_fields_match": true,
+      "metadata_match": true,
+      "sensor_real": true,
+      "hz": 200,
+      "range_g": 8,
+      "protocol": "UDP",
+      "raw_rows": 6811,
+      "recorded_s": 34.101684,
+      "candidate_s": 30.04496899999895,
+      "candidate_nonoverlap_windows": 14,
+      "excluded_range_rows": 0,
+      "previous_numeric_model_use": true,
+      "blocking_reasons": [
+        "Incluida en snapshot: usada en evaluaciones y ahora entrenamiento final; no independiente.",
+        "Identidad/actividad/transiciones no cuentan con revisión aprobada; no se inventa confirmación."
+      ]
+    },
+    {
+      "session": "20261117_133759_6576fce465",
+      "kind": "dataset",
+      "subject": "S03",
+      "activity": "correr",
+      "review": "pending",
+      "original_files_sha256": {
+        "eventos.jsonl": "6893698520547c0e8fdc94acc7b90f29e7aacbb92350d0d2fcd343d585c47eee",
+        "raw.csv": "1f733ed6d0b9e6783d4c82efba345033cf4094fdf2de5792ad3d2a0c371fd666",
+        "data.csv": "470c349a7b98f739f6ae2c891025ed2e3ade479ea3beee511612cbd1dfad31ab",
+        "metadata.json": "7f7da3b1142fe08863c1c7eb9fe532b3e11f3d2a66a31e64f64500fb8fadd204"
+      },
+      "raw_data_physical_fields_match": true,
+      "metadata_match": true,
+      "sensor_real": true,
+      "hz": 200,
+      "range_g": 8,
+      "protocol": "UDP",
+      "raw_rows": 6821,
+      "recorded_s": 34.101908,
+      "candidate_s": 30.09933199999896,
+      "candidate_nonoverlap_windows": 15,
+      "excluded_range_rows": 0,
+      "previous_numeric_model_use": true,
+      "blocking_reasons": [
+        "Incluida en snapshot: usada en evaluaciones y ahora entrenamiento final; no independiente.",
+        "Identidad/actividad/transiciones no cuentan con revisión aprobada; no se inventa confirmación."
+      ]
+    },
+    {
+      "session": "20261117_133958_b56e9b2b23",
+      "kind": "dataset",
+      "subject": "S03",
+      "activity": "correr",
+      "review": "pending",
+      "original_files_sha256": {
+        "eventos.jsonl": "cdea0393b0feaeef278f3b9b124cda8fc4555e8ce5c88455b1b8a647209cfe17",
+        "raw.csv": "10048ac5108c638be0966a6b53b7d2c076d8068e91938c780e4e6365f6425891",
+        "data.csv": "f0577ece96e8cb37156915467d7439064947398e6fd22143bfaa5a3b424bac91",
+        "metadata.json": "f125ff5943e6da97c7edae1e9cff03665b5ae133050219dd6c03c0bba9bc907c"
+      },
+      "raw_data_physical_fields_match": true,
+      "metadata_match": true,
+      "sensor_real": true,
+      "hz": 200,
+      "range_g": 8,
+      "protocol": "UDP",
+      "raw_rows": 12811,
+      "recorded_s": 64.102283,
+      "candidate_s": 60.04410000000763,
+      "candidate_nonoverlap_windows": 29,
+      "excluded_range_rows": 0,
+      "previous_numeric_model_use": true,
+      "blocking_reasons": [
+        "Incluida en snapshot: usada en evaluaciones y ahora entrenamiento final; no independiente.",
+        "Identidad/actividad/transiciones no cuentan con revisión aprobada; no se inventa confirmación."
+      ]
+    },
+    {
+      "session": "20261117_134214_5200e4bc71",
+      "kind": "dataset",
+      "subject": "S03",
+      "activity": "quieto",
+      "review": "pending",
+      "original_files_sha256": {
+        "eventos.jsonl": "06332d2661cf08b2c9c6a89bf406943abd32e45f11584d73d9397936bcc9c32b",
+        "raw.csv": "b43f4fd1224d6e735d5879997e7aa8288e2ea0682d1aea4eb8ed9949e7a9a6dd",
+        "data.csv": "5283aec0b0efd104b6ed469d8b376a794a71e57c8264bc0f44e4f48541131aff",
+        "metadata.json": "9d6b5e3cb68f59419430777c573e5a761e87944670eb9a750de0065720083cb2"
+      },
+      "raw_data_physical_fields_match": true,
+      "metadata_match": true,
+      "sensor_real": true,
+      "hz": 200,
+      "range_g": 8,
+      "protocol": "UDP",
+      "raw_rows": 36741,
+      "recorded_s": 184.101815,
+      "candidate_s": 179.664266999944,
+      "candidate_nonoverlap_windows": 88,
+      "excluded_range_rows": 0,
+      "previous_numeric_model_use": true,
+      "blocking_reasons": [
+        "Incluida en snapshot: usada en evaluaciones y ahora entrenamiento final; no independiente.",
+        "Identidad/actividad/transiciones no cuentan con revisión aprobada; no se inventa confirmación."
+      ]
+    },
+    {
+      "session": "20261117_134540_ad58f3e5b5",
+      "kind": "dataset",
+      "subject": "S03",
+      "activity": "saltar",
+      "review": "pending",
+      "original_files_sha256": {
+        "eventos.jsonl": "60784f3138d65aac28898cefc47de285566f18d2629d7972336eb32003635cd6",
+        "raw.csv": "ac93f15ed748f5a3764b594ac2434e77c576bbcc76849ec9890909564aa40a27",
+        "data.csv": "7486f12f52e777311093c5c13592a6e9a289887590d69542939fb4ce7be83b01",
+        "metadata.json": "7ee22151688bcc91f48a670b3890dc84eafaba053eb66108d6996a04fe770692"
+      },
+      "raw_data_physical_fields_match": true,
+      "metadata_match": true,
+      "sensor_real": true,
+      "hz": 200,
+      "range_g": 8,
+      "protocol": "UDP",
+      "raw_rows": 6821,
+      "recorded_s": 34.103073,
+      "candidate_s": 30.080092999998975,
+      "candidate_nonoverlap_windows": 13,
+      "excluded_range_rows": 2,
+      "previous_numeric_model_use": true,
+      "blocking_reasons": [
+        "Incluida en snapshot: usada en evaluaciones y ahora entrenamiento final; no independiente.",
+        "Identidad/actividad/transiciones no cuentan con revisión aprobada; no se inventa confirmación."
+      ]
+    },
+    {
+      "session": "20261117_134711_c3fd8edd0b",
+      "kind": "dataset",
+      "subject": "S03",
+      "activity": "saltar",
+      "review": "pending",
+      "original_files_sha256": {
+        "eventos.jsonl": "324f57093ef1e4aaa5b31ada964d35583682867febbeea37d7d3cf90fbec8d8f",
+        "raw.csv": "2f39e60ed54248bba08909ee48f1ee61835cc32fdf7cb13b8a6dbab28bd23fc4",
+        "data.csv": "30d486eda6678f047c6796a8a48ea76501cfc9370aad52fd3998433a53b8196f",
+        "metadata.json": "c0fad220b2009d2b6d6744ff191e33c3bcd98c57db98c9fec8936d8ada09f20d"
+      },
+      "raw_data_physical_fields_match": true,
+      "metadata_match": true,
+      "sensor_real": true,
+      "hz": 200,
+      "range_g": 8,
+      "protocol": "UDP",
+      "raw_rows": 6821,
+      "recorded_s": 34.101409,
+      "candidate_s": 30.07864199999886,
+      "candidate_nonoverlap_windows": 13,
+      "excluded_range_rows": 2,
+      "previous_numeric_model_use": true,
+      "blocking_reasons": [
+        "Incluida en snapshot: usada en evaluaciones y ahora entrenamiento final; no independiente.",
+        "Identidad/actividad/transiciones no cuentan con revisión aprobada; no se inventa confirmación."
+      ]
+    },
+    {
+      "session": "20261117_134827_ece18cbf7d",
+      "kind": "dataset",
+      "subject": "S03",
+      "activity": "saltar",
+      "review": "pending",
+      "original_files_sha256": {
+        "eventos.jsonl": "d016b4038910f53279577dc3d8b4eaebd5e7a1f0bcd2ca671c688854cbf1fb68",
+        "raw.csv": "82f238a761777361e7f537416a58484845b21685acb948ba4a4615d619013741",
+        "data.csv": "6d65e8a6bb8eaf4e8863dcae3266f8edbcb5f401a58275f95b1f99ed72d1133b",
+        "metadata.json": "04fc664303912cc42d1550328daf5bd05b455db67471db666304a50db4be15be"
+      },
+      "raw_data_physical_fields_match": true,
+      "metadata_match": true,
+      "sensor_real": true,
+      "hz": 200,
+      "range_g": 8,
+      "protocol": "UDP",
+      "raw_rows": 6821,
+      "recorded_s": 34.101272,
+      "candidate_s": 30.0120489999989,
+      "candidate_nonoverlap_windows": 11,
+      "excluded_range_rows": 8,
+      "previous_numeric_model_use": true,
+      "blocking_reasons": [
+        "Incluida en snapshot: usada en evaluaciones y ahora entrenamiento final; no independiente.",
+        "Identidad/actividad/transiciones no cuentan con revisión aprobada; no se inventa confirmación."
+      ]
+    },
+    {
+      "session": "20261117_134947_4ee6dfccd8",
+      "kind": "dataset",
+      "subject": "S03",
+      "activity": "saltar",
+      "review": "pending",
+      "original_files_sha256": {
+        "eventos.jsonl": "02a51925aef4a36e0f1fba0981f7eac0de5ec1a1109157e3f418e3c728d5de6d",
+        "raw.csv": "2775f9428ca79a0fc630079418383b675d0d98d1bcf953d19c3a20d68727bf75",
+        "data.csv": "2a1fade0366606a260a7c3a4ffdcc82c84784481814ee31d9d0834dcbf71b050",
+        "metadata.json": "f1fe053bdb1b058cbb4db19dd16ec6e2e69bbe2dfad79f8f64082c4c6961a68e"
+      },
+      "raw_data_physical_fields_match": true,
+      "metadata_match": true,
+      "sensor_real": true,
+      "hz": 200,
+      "range_g": 8,
+      "protocol": "UDP",
+      "raw_rows": 6821,
+      "recorded_s": 34.10177,
+      "candidate_s": 30.097691999999174,
+      "candidate_nonoverlap_windows": 14,
+      "excluded_range_rows": 0,
+      "previous_numeric_model_use": true,
+      "blocking_reasons": [
+        "Incluida en snapshot: usada en evaluaciones y ahora entrenamiento final; no independiente.",
+        "Identidad/actividad/transiciones no cuentan con revisión aprobada; no se inventa confirmación."
+      ]
+    },
+    {
+      "session": "20261117_135327_2b10e711a6",
+      "kind": "dataset",
+      "subject": "S03",
+      "activity": "saltar",
+      "review": "pending",
+      "original_files_sha256": {
+        "eventos.jsonl": "985bdd6ac79840815dd1d37e396fd8c31d0ec19ca97e800fd142760a5e5927c7",
+        "raw.csv": "852c78ae601b368a37ddc44b48ea3b22ee7935f977d46598709bd8cd5678213b",
+        "data.csv": "62808d622a5af78649cfd784b2498bfc8bcc0daae2bfdaf66db39203409ee1dd",
+        "metadata.json": "086e36879d238518af4a8890538c5cba4faf9ac4378a75a0738e4834999162b4"
+      },
+      "raw_data_physical_fields_match": true,
+      "metadata_match": true,
+      "sensor_real": true,
+      "hz": 200,
+      "range_g": 8,
+      "protocol": "UDP",
+      "raw_rows": 6821,
+      "recorded_s": 34.101395,
+      "candidate_s": 30.09554699999883,
+      "candidate_nonoverlap_windows": 15,
+      "excluded_range_rows": 0,
+      "previous_numeric_model_use": true,
+      "blocking_reasons": [
+        "Incluida en snapshot: usada en evaluaciones y ahora entrenamiento final; no independiente.",
+        "Identidad/actividad/transiciones no cuentan con revisión aprobada; no se inventa confirmación."
+      ]
+    },
+    {
+      "session": "20261117_135613_3c017ee01e",
+      "kind": "dataset",
+      "subject": "S03",
+      "activity": "saltar",
+      "review": "pending",
+      "original_files_sha256": {
+        "eventos.jsonl": "5d1a73c6a49868ce773e42a583a1e868d7dfe77e8c3df13e6a1b1dbae05e1359",
+        "raw.csv": "45c0d681a7a98aca0d037d9da910078bda8ef6afb3f899348deb3395d9128b62",
+        "data.csv": "0e06b4a8d3ecefae1ad5f8b8f9103562f8ea1c19d8750213ea4ab2a6679484ff",
+        "metadata.json": "f201e7a361de9afa2fb6d7ba47cad50d9fd99d94b3996feb0c4cd56504c7f2f2"
+      },
+      "raw_data_physical_fields_match": true,
+      "metadata_match": true,
+      "sensor_real": true,
+      "hz": 200,
+      "range_g": 8,
+      "protocol": "UDP",
+      "raw_rows": 6811,
+      "recorded_s": 34.101357,
+      "candidate_s": 30.038918999998927,
+      "candidate_nonoverlap_windows": 14,
+      "excluded_range_rows": 0,
+      "previous_numeric_model_use": true,
+      "blocking_reasons": [
+        "Incluida en snapshot: usada en evaluaciones y ahora entrenamiento final; no independiente.",
+        "Identidad/actividad/transiciones no cuentan con revisión aprobada; no se inventa confirmación."
+      ]
+    },
+    {
+      "session": "20261117_135815_5ecb2464e8",
+      "kind": "dataset",
+      "subject": "S03",
+      "activity": "trotar",
+      "review": "pending",
+      "original_files_sha256": {
+        "eventos.jsonl": "80b972699a14b6a7c12c39741330d9bf088c509e7c9316a17803b0dd420ff3f8",
+        "raw.csv": "6a20ab06a07f6780b7e6ecbd120a6c86ef7934f0dc28ca131eca6c6fc72a6b64",
+        "data.csv": "c17f1a841e0bd38cf0e91c2c1ee5dc0c60001fe7e1af3ecd1cc91bfd1bb11e53",
+        "metadata.json": "7aa8267b9a0f2dc6680501b868b721fa30a138931fb2de11cd82ba94817a50f0"
+      },
+      "raw_data_physical_fields_match": true,
+      "metadata_match": true,
+      "sensor_real": true,
+      "hz": 200,
+      "range_g": 8,
+      "protocol": "UDP",
+      "raw_rows": 12821,
+      "recorded_s": 64.103131,
+      "candidate_s": 60.09573100000738,
+      "candidate_nonoverlap_windows": 29,
+      "excluded_range_rows": 0,
+      "previous_numeric_model_use": true,
+      "blocking_reasons": [
+        "Incluida en snapshot: usada en evaluaciones y ahora entrenamiento final; no independiente.",
+        "Identidad/actividad/transiciones no cuentan con revisión aprobada; no se inventa confirmación."
+      ]
+    },
+    {
+      "session": "20261117_140047_1c0f03023e",
+      "kind": "dataset",
+      "subject": "S03",
+      "activity": "trotar",
+      "review": "pending",
+      "original_files_sha256": {
+        "eventos.jsonl": "9ededac86c16cc6c53fbb19c3db9358b214436820a2f03fd2f23359f94a4b519",
+        "raw.csv": "1034a960ab28b0b02362192be39f356710666adbe59584c963553cc99cc10ef4",
+        "data.csv": "dba81d67d4e1a343139ef4a65f22586c1df12fee35989cc7c8844bfa1d17994d",
+        "metadata.json": "05b51218aa450d51aaa64f95b1b2adb5d97cb2666ed3f44e0986330fc34b7449"
+      },
+      "raw_data_physical_fields_match": true,
+      "metadata_match": true,
+      "sensor_real": true,
+      "hz": 200,
+      "range_g": 8,
+      "protocol": "UDP",
+      "raw_rows": 12821,
+      "recorded_s": 64.101246,
+      "candidate_s": 60.07659200000673,
+      "candidate_nonoverlap_windows": 27,
+      "excluded_range_rows": 0,
+      "previous_numeric_model_use": true,
+      "blocking_reasons": [
+        "Incluida en snapshot: usada en evaluaciones y ahora entrenamiento final; no independiente.",
+        "Identidad/actividad/transiciones no cuentan con revisión aprobada; no se inventa confirmación."
+      ]
+    },
+    {
+      "session": "20261117_140338_2d5b1ed771",
+      "kind": "dataset",
+      "subject": "S03",
+      "activity": "trotar",
+      "review": "pending",
+      "original_files_sha256": {
+        "eventos.jsonl": "ea3abb3d4dcc89d3d655ed117d7333b1a636d0cfef41054868ba9e66081155e1",
+        "raw.csv": "5e26108405eedc8d8cfbfb169044b955d016656993f084ccede58584bcdded1d",
+        "data.csv": "f586de28021abd216b11b9f5fbd95870fc797ebb038c55ca5a7efce980e52e61",
+        "metadata.json": "8be041415309c930736c19519d7c1bd8d3bbe3a86666a12d838fa93e00301026"
+      },
+      "raw_data_physical_fields_match": true,
+      "metadata_match": true,
+      "sensor_real": true,
+      "hz": 200,
+      "range_g": 8,
+      "protocol": "UDP",
+      "raw_rows": 12821,
+      "recorded_s": 64.101735,
+      "candidate_s": 60.08639800000763,
+      "candidate_nonoverlap_windows": 29,
+      "excluded_range_rows": 0,
+      "previous_numeric_model_use": true,
+      "blocking_reasons": [
+        "Incluida en snapshot: usada en evaluaciones y ahora entrenamiento final; no independiente.",
+        "Identidad/actividad/transiciones no cuentan con revisión aprobada; no se inventa confirmación."
+      ]
+    },
+    {
+      "session": "20261117_141634_5c60ab7188",
+      "kind": "dataset",
+      "subject": "S03",
+      "activity": "caminar",
+      "review": "pending",
+      "original_files_sha256": {
+        "eventos.jsonl": "c0f59102821384391612632da869261a0edebeaea0ab42fac9005928553a2131",
+        "raw.csv": "e47bb09f085dc9ccf69c4cc1463dc8b94b0186d69d9e7c687e9acee4ae27fc81",
+        "data.csv": "6ea596a6dea9c852e8c3ed49932247b3376a69d6e58176e7e3e75ddbf528794d",
+        "metadata.json": "c6dd47c27c01e9e276141584b9b17d7e19211cfa3d4445ac23364b3764a4a059"
+      },
+      "raw_data_physical_fields_match": true,
+      "metadata_match": true,
+      "sensor_real": true,
+      "hz": 200,
+      "range_g": 8,
+      "protocol": "UDP",
+      "raw_rows": 2821,
+      "recorded_s": 14.101417,
+      "candidate_s": 10.095488000000124,
+      "candidate_nonoverlap_windows": 5,
+      "excluded_range_rows": 0,
+      "previous_numeric_model_use": true,
+      "blocking_reasons": [
+        "Incluida en snapshot: usada en evaluaciones y ahora entrenamiento final; no independiente.",
+        "Identidad/actividad/transiciones no cuentan con revisión aprobada; no se inventa confirmación."
+      ]
+    },
+    {
+      "session": "20261117_141703_dd99edc493",
+      "kind": "dataset",
+      "subject": "S03",
+      "activity": "quieto",
+      "review": "pending",
+      "original_files_sha256": {
+        "eventos.jsonl": "9219c14b0f5a23164ceb55128f792f5090bda0ac52ffe645351ee644866ece84",
+        "raw.csv": "70413fa180be9b741f4e245d0958ed5675aad09a872b32f7601ff47e1588177d",
+        "data.csv": "fd6ec768672d86ad5e71006ba6b78ffc13bb1f96897eaed739bf7d46b104f24e",
+        "metadata.json": "d28be8d34e5156ded3398950f8b571214a01bfbee7d48123096731fae913039a"
+      },
+      "raw_data_physical_fields_match": true,
+      "metadata_match": true,
+      "sensor_real": true,
+      "hz": 200,
+      "range_g": 8,
+      "protocol": "UDP",
+      "raw_rows": 2821,
+      "recorded_s": 14.1012,
+      "candidate_s": 10.094071000000113,
+      "candidate_nonoverlap_windows": 5,
+      "excluded_range_rows": 0,
+      "previous_numeric_model_use": true,
+      "blocking_reasons": [
+        "Incluida en snapshot: usada en evaluaciones y ahora entrenamiento final; no independiente.",
+        "Identidad/actividad/transiciones no cuentan con revisión aprobada; no se inventa confirmación."
+      ]
+    },
+    {
+      "session": "20261118_140802_69b07e8a9b",
+      "kind": "dataset",
+      "subject": "S01",
+      "activity": "caminar",
+      "review": "pending",
+      "original_files_sha256": {
+        "eventos.jsonl": "c007f8b82a1f670afcd225e79a505adc7397af98d5f38af479eb34b502199659",
+        "raw.csv": "a6744231b781ea7a25c182f4fcaa64ea69dc20e16e9549f016b3ed3b30a9e49a",
+        "data.csv": "da345fba87ee202467c134aaaca4671dcc742b206ce5139d7b351e923fdb31dd",
+        "metadata.json": "f288c5e1a24308711d88a37ac2b156105cd929db8d5f9a10923389d805720f2d"
+      },
+      "raw_data_physical_fields_match": true,
+      "metadata_match": true,
+      "sensor_real": true,
+      "hz": 200,
+      "range_g": 8,
+      "protocol": "UDP",
+      "raw_rows": 37421,
+      "recorded_s": 187.101348,
+      "candidate_s": 183.07044099993945,
+      "candidate_nonoverlap_windows": 90,
+      "excluded_range_rows": 0,
+      "previous_numeric_model_use": true,
+      "blocking_reasons": [
+        "Incluida en snapshot: usada en evaluaciones y ahora entrenamiento final; no independiente.",
+        "Identidad/actividad/transiciones no cuentan con revisión aprobada; no se inventa confirmación."
+      ]
+    },
+    {
+      "session": "20261118_141200_755b69a118",
+      "kind": "dataset",
+      "subject": "S01",
+      "activity": "correr",
+      "review": "pending",
+      "original_files_sha256": {
+        "eventos.jsonl": "4614e8fe47e81ae3e1321e0227133267bb0b6b666e2e1e2bf993b3fe99608a16",
+        "raw.csv": "9745c1a31d05f0d4c94af08232aa8dd6c7bba40d971f6f81a20ff06fd02a5f8f",
+        "data.csv": "9cb4ee7e54d73c3230c8dae185c1c31da96e6b0ae6ef1b8ed5c2060d5a3fa60a",
+        "metadata.json": "fc209840c3a04cc8ad4f20672d0351f90db8d89c704792327f8c4af9de940a1d"
+      },
+      "raw_data_physical_fields_match": true,
+      "metadata_match": true,
+      "sensor_real": true,
+      "hz": 200,
+      "range_g": 8,
+      "protocol": "UDP",
+      "raw_rows": 24520,
+      "recorded_s": 123.08501,
+      "candidate_s": 0.0,
+      "candidate_nonoverlap_windows": 0,
+      "excluded_range_rows": 0,
+      "previous_numeric_model_use": true,
+      "blocking_reasons": [
+        "Incluida en snapshot: usada en evaluaciones y ahora entrenamiento final; no independiente.",
+        "Identidad/actividad/transiciones no cuentan con revisión aprobada; no se inventa confirmación.",
+        "Cierre de transporte no confirmado; requiere recuperación verificada antes de acreditar datos."
+      ]
+    },
+    {
+      "session": "20261118_142243_d0eef6cee8",
+      "kind": "dataset",
+      "subject": "S01",
+      "activity": "correr",
+      "review": "pending",
+      "original_files_sha256": {
+        "eventos.jsonl": "e2fa92e16c459b34d016f21133d74f0ff4d4530e41faaf94ef1b39f5fa7e5926",
+        "raw.csv": "7f2b40673bdf806dbdedb4be932e293bc67f057f0772c04b110f322001ac2060",
+        "data.csv": "d863e25a3dcd85053152b46a3f8267b9ae19bff01ea3ab242dc607951f546c0c",
+        "metadata.json": "546916c9c2cea059d65fa5a8e4bb550941840bc5f9505c34f4caa4ddaef1c25c"
+      },
+      "raw_data_physical_fields_match": true,
+      "metadata_match": true,
+      "sensor_real": true,
+      "hz": 200,
+      "range_g": 8,
+      "protocol": "UDP",
+      "raw_rows": 12821,
+      "recorded_s": 64.101424,
+      "candidate_s": 60.09918500000751,
+      "candidate_nonoverlap_windows": 30,
+      "excluded_range_rows": 0,
+      "previous_numeric_model_use": true,
+      "blocking_reasons": [
+        "Incluida en snapshot: usada en evaluaciones y ahora entrenamiento final; no independiente.",
+        "Identidad/actividad/transiciones no cuentan con revisión aprobada; no se inventa confirmación."
+      ]
+    },
+    {
+      "session": "20261118_142418_d9cf54c9f4",
+      "kind": "dataset",
+      "subject": "S01",
+      "activity": "quieto",
+      "review": "pending",
+      "original_files_sha256": {
+        "eventos.jsonl": "d4592a0e723e9e8209adcf64d495ae27edb115b938590f4050c1a056071ab87d",
+        "raw.csv": "de99b961c024799216d53da0a850403a46fc8ad12ab937b0bf1ca81459dcbd07",
+        "data.csv": "ede0b9c7dea478974a0b4a97a2eeb2b0b90ed1f1fd0be63654b354c69afc08e1",
+        "metadata.json": "69b9c59eb4ec32289a58efd6c8926b65c76b4e6507af09a480f74870bc31958a"
+      },
+      "raw_data_physical_fields_match": true,
+      "metadata_match": true,
+      "sensor_real": true,
+      "hz": 200,
+      "range_g": 8,
+      "protocol": "UDP",
+      "raw_rows": 37391,
+      "recorded_s": 187.101509,
+      "candidate_s": 182.9169009999399,
+      "candidate_nonoverlap_windows": 89,
+      "excluded_range_rows": 0,
+      "previous_numeric_model_use": true,
+      "blocking_reasons": [
+        "Incluida en snapshot: usada en evaluaciones y ahora entrenamiento final; no independiente.",
+        "Identidad/actividad/transiciones no cuentan con revisión aprobada; no se inventa confirmación."
+      ]
+    },
+    {
+      "session": "20261118_142739_d09a91c23b",
+      "kind": "dataset",
+      "subject": "S01",
+      "activity": "saltar",
+      "review": "pending",
+      "original_files_sha256": {
+        "eventos.jsonl": "303a821416a26495a500b968d66716c4c48c5e0a2d19fbbbf42a705bc54ba718",
+        "raw.csv": "b098d6ca136ad4d7f3e7fb166fcb1466cce81b76295b46d480065a34c4d170c9",
+        "data.csv": "910ac0406a1a18acac4ec4fb2d85c1f79a33b8d4fc0228e9d01cc7393670d1fd",
+        "metadata.json": "ec25eeb44d8df9b35bb35de29628629da2d7dbededa56a7a622a2b751b59e3ab"
+      },
+      "raw_data_physical_fields_match": true,
+      "metadata_match": true,
+      "sensor_real": true,
+      "hz": 200,
+      "range_g": 8,
+      "protocol": "UDP",
+      "raw_rows": 23670,
+      "recorded_s": 118.349807,
+      "candidate_s": 114.34374099997984,
+      "candidate_nonoverlap_windows": 57,
+      "excluded_range_rows": 0,
+      "previous_numeric_model_use": true,
+      "blocking_reasons": [
+        "Incluida en snapshot: usada en evaluaciones y ahora entrenamiento final; no independiente.",
+        "Identidad/actividad/transiciones no cuentan con revisión aprobada; no se inventa confirmación."
+      ]
+    },
+    {
+      "session": "20261118_143307_9a10659c3b",
+      "kind": "dataset",
+      "subject": "S01",
+      "activity": "saltar",
+      "review": "pending",
+      "original_files_sha256": {
+        "eventos.jsonl": "8fd17583699c24eba47fe25067adf2753c9e78e785a912963c0562e7a08f648c",
+        "raw.csv": "950bbc64da969adc7d0696ca834da4d3d3b6a82135bd54afeba0194f9117474e",
+        "data.csv": "e9d0a53b05cace388f08bb28922286d79f755f915f55682abd955a15b3db07fd",
+        "metadata.json": "721ecc20d6b80eea75477f1b67b2b35931aad73b13e663df43c4455e1ae2dc80"
+      },
+      "raw_data_physical_fields_match": true,
+      "metadata_match": true,
+      "sensor_real": true,
+      "hz": 200,
+      "range_g": 8,
+      "protocol": "UDP",
+      "raw_rows": 13821,
+      "recorded_s": 69.101969,
+      "candidate_s": 65.08523900000897,
+      "candidate_nonoverlap_windows": 32,
+      "excluded_range_rows": 0,
+      "previous_numeric_model_use": true,
+      "blocking_reasons": [
+        "Incluida en snapshot: usada en evaluaciones y ahora entrenamiento final; no independiente.",
+        "Identidad/actividad/transiciones no cuentan con revisión aprobada; no se inventa confirmación."
+      ]
+    },
+    {
+      "session": "20261118_143741_4e650e6e3c",
+      "kind": "dataset",
+      "subject": "S01",
+      "activity": "trotar",
+      "review": "pending",
+      "original_files_sha256": {
+        "eventos.jsonl": "deae20125b91bbed443a315a8a8f2f0d51e291e46412e7b5d6091dc759375e3b",
+        "raw.csv": "73d028655fa6eb4ef0c1f41fb515351150b6e3cf44b48eb6de281287b1558f69",
+        "data.csv": "bba614757d7f502c3edf51e65f8e1ba8f3d7d31bee4cbfc1623fc9ab6a75843b",
+        "metadata.json": "8c9a6fb4ab4d8adbe1f95c3fa1a9603bfff45f6954ecc9f406d696208a2f4ed2"
+      },
+      "raw_data_physical_fields_match": true,
+      "metadata_match": true,
+      "sensor_real": true,
+      "hz": 200,
+      "range_g": 8,
+      "protocol": "UDP",
+      "raw_rows": 37421,
+      "recorded_s": 187.101446,
+      "candidate_s": 183.08723499993997,
+      "candidate_nonoverlap_windows": 91,
+      "excluded_range_rows": 0,
+      "previous_numeric_model_use": true,
+      "blocking_reasons": [
+        "Incluida en snapshot: usada en evaluaciones y ahora entrenamiento final; no independiente.",
+        "Identidad/actividad/transiciones no cuentan con revisión aprobada; no se inventa confirmación."
+      ]
+    },
+    {
+      "session": "20261118_145048_66a9fae540",
+      "kind": "dataset",
+      "subject": "S02",
+      "activity": "saltar",
+      "review": "pending",
+      "original_files_sha256": {
+        "eventos.jsonl": "5e7448248a2249d0efcea206d02c748b331d1d003629e89ac291ef70793dd6e3",
+        "raw.csv": "a66f3320944e9ee19d02f542e8e7cf0a6823c75e7eb4345937a36b4e324b6e73",
+        "data.csv": "a768788f106e453d2f6aed24a47c08678d906a65abf6b544d38fa9a2e73379bf",
+        "metadata.json": "b8c338948cbce9284df55c0a9be3baf9d6081010aa976235fd1b02678ce19c23"
+      },
+      "raw_data_physical_fields_match": true,
+      "metadata_match": true,
+      "sensor_real": true,
+      "hz": 200,
+      "range_g": 8,
+      "protocol": "UDP",
+      "raw_rows": 37421,
+      "recorded_s": 187.103796,
+      "candidate_s": 183.05061299994068,
+      "candidate_nonoverlap_windows": 86,
+      "excluded_range_rows": 2,
+      "previous_numeric_model_use": true,
+      "blocking_reasons": [
+        "Incluida en snapshot: usada en evaluaciones y ahora entrenamiento final; no independiente.",
+        "Identidad/actividad/transiciones no cuentan con revisión aprobada; no se inventa confirmación."
+      ]
+    },
+    {
+      "session": "20261118_145413_9d5ef41955",
+      "kind": "dataset",
+      "subject": "S02",
+      "activity": "caminar",
+      "review": "pending",
+      "original_files_sha256": {
+        "eventos.jsonl": "95ab239fa03fa336af2e5d1d73e03c448834966bf228d507dd9cc767b56a11a5",
+        "raw.csv": "4dbdbef23524685bbc5371c9c6f2d2b767e59fbc25753feedaea74efe7804b0f",
+        "data.csv": "0a3d9f1d631c84c69a48ff3c3e846cfcc41d79d1c01bece28f7ae1a45e72897f",
+        "metadata.json": "8e72b962aec12eb377d0c65caaa3a1c9b2d46b382f980cd27ab630896750976d"
+      },
+      "raw_data_physical_fields_match": true,
+      "metadata_match": true,
+      "sensor_real": true,
+      "hz": 200,
+      "range_g": 8,
+      "protocol": "UDP",
+      "raw_rows": 37421,
+      "recorded_s": 187.101368,
+      "candidate_s": 183.087416999941,
+      "candidate_nonoverlap_windows": 91,
+      "excluded_range_rows": 0,
+      "previous_numeric_model_use": true,
+      "blocking_reasons": [
+        "Incluida en snapshot: usada en evaluaciones y ahora entrenamiento final; no independiente.",
+        "Identidad/actividad/transiciones no cuentan con revisión aprobada; no se inventa confirmación."
+      ]
+    },
+    {
+      "session": "20261118_145732_0c460558ac",
+      "kind": "dataset",
+      "subject": "S02",
+      "activity": "correr",
+      "review": "pending",
+      "original_files_sha256": {
+        "eventos.jsonl": "21b0deef6c295a18a09edf7facb7b3e0b95150d990938290c68f5ae0e646ab0b",
+        "raw.csv": "2d8dcd37986203d88d1be76f1f251cfe79d71ecd089671745bf5dd830278b811",
+        "data.csv": "7846f045ce9954e7193a3a43077edbe6f43230374d9b3aa1cd411540cc1444ac",
+        "metadata.json": "80db18c896a17c1cd75b684571bbef62c3969910b2e47adf6eb7047660510da2"
+      },
+      "raw_data_physical_fields_match": true,
+      "metadata_match": true,
+      "sensor_real": true,
+      "hz": 200,
+      "range_g": 8,
+      "protocol": "UDP",
+      "raw_rows": 37421,
+      "recorded_s": 187.101397,
+      "candidate_s": 181.46563699994127,
+      "candidate_nonoverlap_windows": 22,
+      "excluded_range_rows": 174,
+      "previous_numeric_model_use": true,
+      "blocking_reasons": [
+        "Incluida en snapshot: usada en evaluaciones y ahora entrenamiento final; no independiente.",
+        "Identidad/actividad/transiciones no cuentan con revisión aprobada; no se inventa confirmación."
+      ]
+    },
+    {
+      "session": "20261118_150111_3cc3880f57",
+      "kind": "dataset",
+      "subject": "S02",
+      "activity": "trotar",
+      "review": "pending",
+      "original_files_sha256": {
+        "eventos.jsonl": "68f33f0c38d18eaed2496842f1046e0f4248a7f2ce86d4bcf7369c9a7c0dcd4c",
+        "raw.csv": "574948b8971e350852fb8584171c1555407414f5b57ea5284a5162d684ef1385",
+        "data.csv": "e05a2c283f642b95e37155f79feffb0de09a665709157b62b2d3ec9be102b797",
+        "metadata.json": "a3a332e13078506198c62d1e1f643e08ea5e79f198c5c4ee8f3ae209958f76ac"
+      },
+      "raw_data_physical_fields_match": true,
+      "metadata_match": true,
+      "sensor_real": true,
+      "hz": 200,
+      "range_g": 8,
+      "protocol": "UDP",
+      "raw_rows": 26990,
+      "recorded_s": 135.115008,
+      "candidate_s": 0.0,
+      "candidate_nonoverlap_windows": 0,
+      "excluded_range_rows": 13,
+      "previous_numeric_model_use": true,
+      "blocking_reasons": [
+        "Incluida en snapshot: usada en evaluaciones y ahora entrenamiento final; no independiente.",
+        "Identidad/actividad/transiciones no cuentan con revisión aprobada; no se inventa confirmación.",
+        "Cierre de transporte no confirmado; requiere recuperación verificada antes de acreditar datos."
+      ]
+    },
+    {
+      "session": "20261118_150511_734c864c69",
+      "kind": "dataset",
+      "subject": "S02",
+      "activity": "trotar",
+      "review": "pending",
+      "original_files_sha256": {
+        "eventos.jsonl": "0896e13a3b0a813ac4e405ea79d04c0f10523137a0d3d51235330afad3951094",
+        "raw.csv": "0f086bf018eaa38688e4182b7517e02635e7f0ce0523475a4e580834fbf7a450",
+        "data.csv": "ab66a5f4017b58c7c6294122417444bb64551998de5bf81fefbb13c3619ceadf",
+        "metadata.json": "7610a0bb034b3e67a00ecbc9c4ee5b44ab2574c89ca9983cbfbb3789c6c8427f"
+      },
+      "raw_data_physical_fields_match": true,
+      "metadata_match": true,
+      "sensor_real": true,
+      "hz": 200,
+      "range_g": 8,
+      "protocol": "UDP",
+      "raw_rows": 11270,
+      "recorded_s": 56.348474,
+      "candidate_s": 52.29150600000533,
+      "candidate_nonoverlap_windows": 22,
+      "excluded_range_rows": 5,
+      "previous_numeric_model_use": true,
+      "blocking_reasons": [
+        "Incluida en snapshot: usada en evaluaciones y ahora entrenamiento final; no independiente.",
+        "Identidad/actividad/transiciones no cuentan con revisión aprobada; no se inventa confirmación."
+      ]
+    },
+    {
+      "session": "20261118_150630_77606b5c9e",
+      "kind": "dataset",
+      "subject": "S02",
+      "activity": "quieto",
+      "review": "pending",
+      "original_files_sha256": {
+        "eventos.jsonl": "f0c48114521720f12da0086da5b379fcd3435c814aa2f8d7a24cca5a6a072215",
+        "raw.csv": "df050ed3218594c66ee54e2801e3e6562a887dda0857db88c799dac352d70de1",
+        "data.csv": "22f9173244beb4d23c7cf09081dff916657eb84afaab04b0d87f25d773cb3862",
+        "metadata.json": "6e8ba15aa8e116ee2630d908ef6ae83ca8c575dd0fb9540a4bd0225b8808da25"
+      },
+      "raw_data_physical_fields_match": true,
+      "metadata_match": true,
+      "sensor_real": true,
+      "hz": 200,
+      "range_g": 8,
+      "protocol": "UDP",
+      "raw_rows": 37421,
+      "recorded_s": 187.102725,
+      "candidate_s": 183.09053199993966,
+      "candidate_nonoverlap_windows": 91,
+      "excluded_range_rows": 0,
+      "previous_numeric_model_use": true,
+      "blocking_reasons": [
+        "Incluida en snapshot: usada en evaluaciones y ahora entrenamiento final; no independiente.",
+        "Identidad/actividad/transiciones no cuentan con revisión aprobada; no se inventa confirmación."
+      ]
+    },
+    {
+      "session": "20261118_151124_e9da42da5a",
+      "kind": "dataset",
+      "subject": "S01",
+      "activity": "saltar",
+      "review": "pending",
+      "original_files_sha256": {
+        "eventos.jsonl": "71bc3eb4f4644a833331596a6d396e80f749eebdc78447101a4cd77a8825e6aa",
+        "raw.csv": "31766d2752829f8d5b3ec448bfdd7ff5769a5fbfc6e12c15d484919a24638afc",
+        "data.csv": "73e02556c6e62487cdb8b5c8e28ff59b0c6caee0693f61bb125980e0784106b0",
+        "metadata.json": "d0316beb18d5b8e9c5a41a9a39a252644e3ec5cc442c2c9a560a89407b4dca72"
+      },
+      "raw_data_physical_fields_match": true,
+      "metadata_match": true,
+      "sensor_real": true,
+      "hz": 200,
+      "range_g": 8,
+      "protocol": "UDP",
+      "raw_rows": 1821,
+      "recorded_s": 9.101389,
+      "candidate_s": 5.093109999999945,
+      "candidate_nonoverlap_windows": 2,
+      "excluded_range_rows": 0,
+      "previous_numeric_model_use": true,
+      "blocking_reasons": [
+        "Incluida en snapshot: usada en evaluaciones y ahora entrenamiento final; no independiente.",
+        "Identidad/actividad/transiciones no cuentan con revisión aprobada; no se inventa confirmación."
+      ]
+    }
+  ],
+  "candidate_coverage_upper_bound": {
+    "caminar": {
+      "S01": 22,
+      "S03": 0
+    },
+    "quieto": {
+      "S01": 17
+    },
+    "trotar": {
+      "S01": 20
+    },
+    "correr": {
+      "S01": 16
+    },
+    "saltar": {
+      "S01": 20
+    }
+  },
+  "support_failures": [
+    "caminar: incluso contando todos los candidatos no aprobados, menos de dos sujetos con >=10 ventanas no solapadas.",
+    "trotar: incluso contando todos los candidatos no aprobados, menos de dos sujetos con >=10 ventanas no solapadas.",
+    "correr: incluso contando todos los candidatos no aprobados, menos de dos sujetos con >=10 ventanas no solapadas.",
+    "saltar: incluso contando todos los candidatos no aprobados, menos de dos sujetos con >=10 ventanas no solapadas.",
+    "quieto: incluso contando todos los candidatos no aprobados, menos de dos sujetos con >=10 ventanas no solapadas."
+  ],
+  "summary": "32 sesiones dataset pertenecen al snapshot. Fuera de él hay 7 pilotos y 10 comparaciones: las cuatro actividades no Caminar solo tienen S01; todas esas revisiones siguen pendientes. No procede aprobarlas automáticamente ni usarlas para decidir paquete.",
+  "source_search": "Todas las fuentes sensor_real de sensores/piloto, comparacion y dataset; dataset_revisado y GAF son derivados, no nuevas adquisiciones.",
+  "prior_use": "Los scripts de modelos verifican el snapshot de 2453 ventanas; las 17 sesiones extra no aparecen en sus arrays de sesiones. Esto no certifica independencia de toda selección previa: comparación TCP/UDP fue usada para protocolo. No se puntúa paquete alguno con estos datos.",
+  "classification_comparison_performed": false,
+  "comparison_selection_set_consumed": false,
+  "independent_comparison_pending": true,
+  "selection": "new_deployment_package_default",
+  "superiority_demonstrated": false,
+  "policy_sha256": "49ddd6ba76065f57e833927093a4a86756fe33fd5d95608c5be0e36dff0a0394"
+}

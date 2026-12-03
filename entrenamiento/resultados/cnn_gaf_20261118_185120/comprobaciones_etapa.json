@@ -1,0 +1,30 @@
+{
+  "initial_math_and_contract_tests_passed": 4,
+  "tests": [
+    "PAA uses all 400 samples exactly once",
+    "GASF equals angular formula and reload",
+    "test extrema do not change training limits",
+    "CNN shape parameters and checkpoint roundtrip"
+  ],
+  "final_verification": {
+    "status": "verified",
+    "outer_models_reloaded": 4,
+    "inner_checkpoints_reloaded": 8,
+    "test_predictions_reproduced": 3202,
+    "gaf_tensors_reproduced": 9812,
+    "logits_and_probabilities_bitwise_reproduced": true,
+    "numpy_weight_archives_match": true,
+    "raw_training_only_scaling_verified": true,
+    "inner_epoch_selection_verified": true,
+    "protected_files_unchanged": 346,
+    "previous_ml_artifacts_unchanged": true,
+    "representation": "GASF float32 3x32x32 from PAA32 of ax/ay/az 400 samples",
+    "LSTM_trained": false,
+    "CNN_LSTM_trained": false,
+    "hardware_access": false,
+    "C_equivalence_verified": false
+  },
+  "executed_training_source_snapshot_unchanged": true,
+  "readonly_reference_unchanged": true,
+  "all_required_model_prediction_preprocessing_history_gaf_files_present": true
+}

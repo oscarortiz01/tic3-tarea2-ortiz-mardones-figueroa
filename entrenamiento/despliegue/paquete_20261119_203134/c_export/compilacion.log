@@ -1,0 +1,2 @@
+gcc -std=c11 -O2 -ffp-contract=off -fPIC -shared runtime_modelos.c -lm -o libtic3_modelos.so
+gcc -std=c11 -O2 -ffp-contract=off -fopenmp runtime_modelos.c prueba_pc.c -lm -o prueba_pc

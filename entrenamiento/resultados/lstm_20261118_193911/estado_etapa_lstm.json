@@ -1,0 +1,36 @@
+{
+  "status": "five_models_completed_pc_only",
+  "dataset_closed": true,
+  "models_completed": [
+    "Naive Bayes",
+    "Random Forest",
+    "SVM",
+    "CNN sobre GAF",
+    "LSTM"
+  ],
+  "models_pending": [
+    "CNN+LSTM"
+  ],
+  "ml_output": "entrenamiento/resultados/ml_20261118_163828",
+  "gaf_output": "entrenamiento/resultados/cnn_gaf_20261118_185120",
+  "gaf_models_external": 4,
+  "gaf_checkpoints_internal": 8,
+  "gaf_predictions_verified": 3202,
+  "gaf_tensors_verified": 9812,
+  "protected_files_unchanged": 346,
+  "previous_ml_artifacts_unchanged": true,
+  "six_model_training_closed": false,
+  "six_model_evaluation_closed": false,
+  "six_model_saving_closed": false,
+  "C_export_prueba_pc_closed": false,
+  "hardware_contacted": false,
+  "B1_B2_started": false,
+  "lstm_output": "entrenamiento/resultados/lstm_20261118_193911",
+  "lstm_models_external": 4,
+  "lstm_checkpoints_internal": 32,
+  "lstm_predictions_verified": 3202,
+  "lstm_mean_subject_f1_macro": 0.4013133171839842,
+  "lstm_random_f1_macro": 0.5859738725312497,
+  "previous_ml_gaf_artifacts_unchanged": true,
+  "previous_artifacts_verified": 243
+}

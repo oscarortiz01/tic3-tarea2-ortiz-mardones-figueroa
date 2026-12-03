@@ -1,0 +1,18 @@
+{
+  "status": "verified",
+  "outer_models_reloaded": 4,
+  "inner_checkpoints_reloaded": 8,
+  "test_predictions_reproduced": 3202,
+  "gaf_tensors_reproduced": 9812,
+  "logits_and_probabilities_bitwise_reproduced": true,
+  "numpy_weight_archives_match": true,
+  "raw_training_only_scaling_verified": true,
+  "inner_epoch_selection_verified": true,
+  "protected_files_unchanged": 346,
+  "previous_ml_artifacts_unchanged": true,
+  "representation": "GASF float32 3x32x32 from PAA32 of ax/ay/az 400 samples",
+  "LSTM_trained": false,
+  "CNN_LSTM_trained": false,
+  "hardware_access": false,
+  "C_equivalence_verified": false
+}

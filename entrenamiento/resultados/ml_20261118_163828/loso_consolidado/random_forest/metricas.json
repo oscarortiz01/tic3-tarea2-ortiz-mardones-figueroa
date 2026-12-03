@@ -1,0 +1,119 @@
+{
+  "accuracy": 0.7863840195678761,
+  "precision_macro": 0.7816541683107536,
+  "recall_macro": 0.7624615812236128,
+  "f1_macro": 0.7679982715443414,
+  "f1_weighted": 0.7928943159226998,
+  "class_order": [
+    "caminar",
+    "trotar",
+    "correr",
+    "saltar",
+    "quieto"
+  ],
+  "n_test": 2453,
+  "confusion_matrix": [
+    [
+      542,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      322,
+      175,
+      3,
+      0
+    ],
+    [
+      0,
+      189,
+      167,
+      16,
+      0
+    ],
+    [
+      0,
+      83,
+      56,
+      363,
+      0
+    ],
+    [
+      2,
+      0,
+      0,
+      0,
+      535
+    ]
+  ],
+  "per_class": {
+    "caminar": {
+      "precision": 0.9963235294117647,
+      "recall": 1.0,
+      "f1-score": 0.998158379373849,
+      "support": 542.0
+    },
+    "trotar": {
+      "precision": 0.5420875420875421,
+      "recall": 0.644,
+      "f1-score": 0.5886654478976234,
+      "support": 500.0
+    },
+    "correr": {
+      "precision": 0.41959798994974873,
+      "recall": 0.4489247311827957,
+      "f1-score": 0.43376623376623374,
+      "support": 372.0
+    },
+    "saltar": {
+      "precision": 0.9502617801047121,
+      "recall": 0.7231075697211156,
+      "f1-score": 0.8212669683257918,
+      "support": 502.0
+    },
+    "quieto": {
+      "precision": 1.0,
+      "recall": 0.9962756052141527,
+      "f1-score": 0.9981343283582089,
+      "support": 537.0
+    },
+    "accuracy": 0.7863840195678761,
+    "macro avg": {
+      "precision": 0.7816541683107536,
+      "recall": 0.7624615812236128,
+      "f1-score": 0.7679982715443414,
+      "support": 2453.0
+    },
+    "weighted avg": {
+      "precision": 0.8076530737296451,
+      "recall": 0.7863840195678761,
+      "f1-score": 0.7928943159226998,
+      "support": 2453.0
+    }
+  },
+  "trotar_correr": {
+    "trotar_support": 500,
+    "correr_support": 372,
+    "trotar_predicted_correr": 175,
+    "correr_predicted_trotar": 189,
+    "accuracy_on_these_true_classes": 0.5607798165137615
+  },
+  "model": "random_forest",
+  "evaluation": "loso_consolidado",
+  "aggregation": "Cada ventana predicha una vez por un modelo que excluyó su sujeto.",
+  "subject_macro_mean": {
+    "accuracy": 0.7856195912245761,
+    "precision_macro": 0.8542027828157033,
+    "recall_macro": 0.7924878962942014,
+    "f1_macro": 0.7443473594386322
+  },
+  "subject_macro_std_ddof0": {
+    "accuracy": 0.0711999090034488,
+    "precision_macro": 0.025510798087408224,
+    "recall_macro": 0.06887877495080896,
+    "f1_macro": 0.09668589438776694
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "seed": 20261119,
+  "windows": 2453,
+  "subjects": [
+    "S01",
+    "S02",
+    "S03"
+  ],
+  "cv": "Tres folds por sujeto dentro de entrenamiento total",
+  "previous_test_metrics_used": false,
+  "configurations": "Rejillas originales de cada tipo de modelo; no lectura de métricas antiguas para seleccionar.",
+  "status": "completed",
+  "input_shape": [
+    400,
+    3
+  ],
+  "unit": "g",
+  "fs_hz": 200,
+  "range_g": 8,
+  "models": [
+    "naive_bayes",
+    "random_forest",
+    "svm",
+    "cnn_gaf",
+    "lstm",
+    "cnn_lstm"
+  ]
+}

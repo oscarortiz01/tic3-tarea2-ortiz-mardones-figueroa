@@ -1,0 +1,140 @@
+{
+  "started_at": "2026-11-18T16:38:29.198583-03:00",
+  "status": "completed",
+  "seed": 20261118,
+  "dataset": "/home/oscar/Escritorio/TIC3 Tarea 2/proyecto_captura/dataset_preparado/parte_a_20261118",
+  "input_shape": [
+    2453,
+    400,
+    3
+  ],
+  "input_columns": [
+    "ax",
+    "ay",
+    "az"
+  ],
+  "unit": "g",
+  "fs_hz": 200,
+  "excluded_predictors": [
+    "gyroscope",
+    "subject",
+    "session",
+    "timestamps",
+    "labels"
+  ],
+  "class_order": [
+    "caminar",
+    "trotar",
+    "correr",
+    "saltar",
+    "quieto"
+  ],
+  "features": [
+    "ax_media",
+    "ax_std",
+    "ax_min",
+    "ax_max",
+    "ax_rango",
+    "ax_rms",
+    "ax_frecuencia_dominante_hz",
+    "ax_energia_fft",
+    "ay_media",
+    "ay_std",
+    "ay_min",
+    "ay_max",
+    "ay_rango",
+    "ay_rms",
+    "ay_frecuencia_dominante_hz",
+    "ay_energia_fft",
+    "az_media",
+    "az_std",
+    "az_min",
+    "az_max",
+    "az_rango",
+    "az_rms",
+    "az_frecuencia_dominante_hz",
+    "az_energia_fft",
+    "magnitud_media",
+    "magnitud_std",
+    "magnitud_min",
+    "magnitud_max",
+    "magnitud_rango",
+    "magnitud_rms",
+    "magnitud_frecuencia_dominante_hz",
+    "magnitud_energia_fft",
+    "corr_xy",
+    "corr_xz",
+    "corr_yz"
+  ],
+  "selection_metric": "inner_f1_macro",
+  "grids": {
+    "naive_bayes": {
+      "model__var_smoothing": [
+        1e-11,
+        1e-09,
+        1e-07,
+        1e-05,
+        0.001,
+        0.1
+      ]
+    },
+    "random_forest": {
+      "model__max_depth": [
+        null,
+        12
+      ],
+      "model__min_samples_leaf": [
+        1,
+        3
+      ],
+      "model__max_features": [
+        "sqrt",
+        0.5
+      ]
+    },
+    "svm": {
+      "model__C": [
+        0.1,
+        1.0,
+        10.0,
+        100.0
+      ],
+      "model__gamma": [
+        "scale",
+        0.01,
+        0.1
+      ]
+    }
+  },
+  "forest_trees": 200,
+  "forest_class_weight": "balanced_subsample",
+  "svm_class_weight": "balanced",
+  "cv_jobs": 3,
+  "estimator_threads": 1,
+  "external_partitions_sha256": "0cfa317ca16300fb179c15cd2ec9770c872689e612f43c40ec478e7db7e96266",
+  "dataset_profile_sha256": "49707b9ac5ab88fca17935085f579a98707f9870700b2f7456fe29bb203b09e1",
+  "inner_policy": "Azar: asignación estratificada de sesiones completas a 2 folds; LOSO: un sujeto interno reservado por fold.",
+  "test_policy": "Prueba excluida de selección y preprocesamiento; sin ajustes tras observar resultados.",
+  "reference_script_sha256": "2bd95700a003bba7c0ab42b92c3fa30489abd5687ad0ba90571d3a1dbc1042f3",
+  "corrected_assignment_sha256": "5dbcab0203e172abab2204edbde5ce42bf6d25e7a57b58c2287650a1adf67e94",
+  "versions": {
+    "python": "3.14.4 (main, Aug 20 2026, 10:41:58) [GCC 15.2.0]",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "sklearn": "1.9.1",
+    "joblib": "1.6.0",
+    "matplotlib": "3.11.2"
+  },
+  "platform": "Linux-7.0.0-38-generic-x86_64-with-glibc2.43",
+  "code_sha256": {
+    "test_ml.py": "000595d6c688dc076abcfc0189ea3f236d2f4a51607f3c9a99b7757d99ffecd2",
+    "verificar_resultados_ml.py": "210dcdab8ee0d25ba3f0705ae1fdb1064ef3b87a572f126a39f875f2bcc2e600",
+    "protocolo_ml.py": "23015536ef3d7638b71011ef3f6e6d85a5db859587ba035f3905d7519998c498",
+    "caracteristicas.py": "df811cae3c2d60932d476fa31cb4316355f376e9e8f0439ead3b2468a54b6479",
+    "01_clasificadores_clasicos.py": "eb23214105051e8cae088763a65d95f62136d26afe10610099d2e5700f21ad9d"
+  },
+  "dl_training": false,
+  "hardware_access": false,
+  "completed_at": "2026-11-18T16:39:04.384699-03:00",
+  "trained_models": 12
+}

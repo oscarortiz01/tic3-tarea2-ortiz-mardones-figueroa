@@ -1,0 +1,37 @@
+{
+  "name": "SmallGafCNN_v1",
+  "input": [
+    3,
+    32,
+    32
+  ],
+  "class_order": [
+    "caminar",
+    "trotar",
+    "correr",
+    "saltar",
+    "quieto"
+  ],
+  "layers": [
+    "Conv2d 3->8 k3 s1 padding1 bias",
+    "ReLU",
+    "MaxPool2d k2 s2",
+    "Conv2d 8->16 k3 s1 padding1 bias",
+    "ReLU",
+    "MaxPool2d k2 s2",
+    "Flatten NCHW 16x8x8=1024",
+    "Linear 1024->32 bias",
+    "ReLU",
+    "Linear 32->5 bias"
+  ],
+  "output": "5 logits; softmax solo al informar probabilidades, sin calibración",
+  "conv_weights_order": "OIHW",
+  "conv_is_cross_correlation": true,
+  "dense_weights_order": "OI",
+  "parameters": 34357,
+  "weights_fp32_bytes": 137428,
+  "input_fp32_bytes": 12288,
+  "largest_single_activation_batch1_fp32_bytes": 32768,
+  "memory_numbers": "Conteos de tensores; no representan consumo total del runtime ni mediciones de hardware destino.",
+  "future_c": "Debe conservar PAA32, escalado entrenado, GASF y orden NCHW. Requiere Conv2D, ReLU, MaxPool, Dense y softmax; verificar equivalencia con prueba_pc. No se ha exportado ni validado C."
+}

@@ -1,0 +1,46 @@
+{
+  "name": "PairedGASFSequenceFusion_v1",
+  "inputs": {
+    "gaf": [
+      3,
+      32,
+      32
+    ],
+    "sequence": [
+      400,
+      3
+    ]
+  },
+  "input_orders": {
+    "gaf": "NCHW",
+    "sequence": "NTC"
+  },
+  "same_window_required": true,
+  "cnn": "CNN GASF anterior sin clasificador final: embedding ReLU de 32",
+  "recurrent": {
+    "input_size": 3,
+    "hidden_size": 32,
+    "layers": 1,
+    "bidirectional": false,
+    "initial_state": "h=c=0 per window",
+    "gate_order": [
+      "i",
+      "f",
+      "g",
+      "o"
+    ],
+    "projection": "Último h -> Dense 16 -> ReLU"
+  },
+  "fusion": "Concat CNN32 + LSTM16 -> Dense 48x16 -> ReLU -> Dense 16x5 logits",
+  "training": "Joint end-to-end from scratch for EVERY fit; no previous learned weights loaded",
+  "parameter_count": 40325,
+  "weights_fp32_bytes": 161300,
+  "class_order": [
+    "caminar",
+    "trotar",
+    "correr",
+    "saltar",
+    "quieto"
+  ],
+  "future_c": "Mantener PAA32, GASF, normalización de secuencia, 400 pasos y concatenación CNN32-LSTM16. Exportación y prueba_pc pendientes."
+}

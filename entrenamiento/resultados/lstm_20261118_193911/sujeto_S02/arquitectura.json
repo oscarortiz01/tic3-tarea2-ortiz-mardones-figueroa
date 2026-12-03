@@ -1,0 +1,46 @@
+{
+  "name": "SmallSequenceLSTM_v1",
+  "input_shape": [
+    400,
+    3
+  ],
+  "tensor_order": "NTC",
+  "hidden_size": 32,
+  "layers": 1,
+  "bidirectional": false,
+  "dropout": 0,
+  "initial_h_c": "zeros for every window; never carried between batches/sessions",
+  "summary": "Último estado h después de 400 pasos -> Dense 16 -> ReLU -> Dense 5 logits",
+  "parameter_count": 5349,
+  "weights_fp32_bytes": 21396,
+  "gate_order": [
+    "i",
+    "f",
+    "g",
+    "o"
+  ],
+  "gate_activations": [
+    "sigmoid",
+    "sigmoid",
+    "tanh",
+    "sigmoid"
+  ],
+  "gate_equations": "gates=W_ih*x+b_ih+W_hh*h+b_hh; c=f*c+i*g; h=o*tanh(c)",
+  "weight_ih_shape": [
+    128,
+    3
+  ],
+  "weight_hh_shape": [
+    128,
+    32
+  ],
+  "bias": "Dos biases PyTorch, b_ih y b_hh; sumar ambos en C.",
+  "class_order": [
+    "caminar",
+    "trotar",
+    "correr",
+    "saltar",
+    "quieto"
+  ],
+  "future_c": "Conservar normalización por eje, 400 pasos, orden i/f/g/o, h0=c0=0 y capas densas; C/prueba_pc pendientes."
+}

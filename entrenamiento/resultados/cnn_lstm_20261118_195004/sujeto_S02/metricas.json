@@ -1,0 +1,116 @@
+{
+  "accuracy": 0.6797752808988764,
+  "precision_macro": 0.4809792229958324,
+  "recall_macro": 0.5830131407054484,
+  "f1_macro": 0.5133067590206257,
+  "f1_weighted": 0.5915760628246626,
+  "class_order": [
+    "caminar",
+    "trotar",
+    "correr",
+    "saltar",
+    "quieto"
+  ],
+  "n_test": 712,
+  "confusion_matrix": [
+    [
+      0,
+      0,
+      0,
+      0,
+      181
+    ],
+    [
+      4,
+      150,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      27,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      16,
+      153,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      180
+    ]
+  ],
+  "per_class": {
+    "caminar": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 181.0
+    },
+    "trotar": {
+      "precision": 0.847457627118644,
+      "recall": 0.974025974025974,
+      "f1-score": 0.9063444108761329,
+      "support": 154.0
+    },
+    "correr": {
+      "precision": 0.058823529411764705,
+      "recall": 0.03571428571428571,
+      "f1-score": 0.044444444444444446,
+      "support": 28.0
+    },
+    "saltar": {
+      "precision": 1.0,
+      "recall": 0.9053254437869822,
+      "f1-score": 0.9503105590062112,
+      "support": 169.0
+    },
+    "quieto": {
+      "precision": 0.4986149584487535,
+      "recall": 1.0,
+      "f1-score": 0.6654343807763401,
+      "support": 180.0
+    },
+    "accuracy": 0.6797752808988764,
+    "macro avg": {
+      "precision": 0.4809792229958324,
+      "recall": 0.5830131407054484,
+      "f1-score": 0.5133067590206257,
+      "support": 712.0
+    },
+    "weighted avg": {
+      "precision": 0.5490255982030564,
+      "recall": 0.6797752808988764,
+      "f1-score": 0.5915760628246626,
+      "support": 712.0
+    }
+  },
+  "trotar_correr": {
+    "trotar_support": 154,
+    "correr_support": 28,
+    "trotar_predicted_correr": 0,
+    "correr_predicted_trotar": 27,
+    "accuracy_on_these_true_classes": 0.8296703296703297
+  },
+  "model": "CNN+LSTM",
+  "evaluation": "sujeto_S02",
+  "n_train": 1741,
+  "selected_candidate": {
+    "id": "h16_lr0.003",
+    "hidden": 16,
+    "learning_rate": 0.003
+  },
+  "selected_epochs": 6,
+  "best_inner_f1": 0.9142134763772829,
+  "seed": 20291117,
+  "training_seconds": 8.162662009999622
+}

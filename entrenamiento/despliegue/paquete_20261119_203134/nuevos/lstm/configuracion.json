@@ -1,0 +1,13 @@
+{
+  "role": "deployment_refit_all_subjects",
+  "candidate": {
+    "id": "h16_lr0.003",
+    "hidden": 16,
+    "learning_rate": 0.003
+  },
+  "epochs": 10,
+  "seed": 20471118,
+  "windows": 2453,
+  "independent_test_performed": false,
+  "old_metrics_not_transferred": true
+}

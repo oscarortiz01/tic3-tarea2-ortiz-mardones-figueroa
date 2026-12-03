@@ -1,0 +1,6 @@
+real,caminar,trotar,correr,saltar,quieto
+caminar,178,0,0,0,9
+trotar,0,70,78,4,0
+correr,0,3,111,0,0
+saltar,0,0,0,123,0
+quieto,0,0,0,0,173

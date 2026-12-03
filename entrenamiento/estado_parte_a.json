@@ -1,0 +1,113 @@
+{
+  "status": "part_A_closed_PC_only_RF3_documented_by_group",
+  "dataset_closed": true,
+  "models_completed": [
+    "Naive Bayes",
+    "Random Forest",
+    "SVM",
+    "CNN sobre GAF",
+    "LSTM",
+    "CNN+LSTM"
+  ],
+  "models_pending": [],
+  "ml_output": "entrenamiento/resultados/ml_20261118_163828",
+  "gaf_output": "entrenamiento/resultados/cnn_gaf_20261118_185120",
+  "gaf_models_external": 4,
+  "gaf_checkpoints_internal": 8,
+  "gaf_predictions_verified": 3202,
+  "gaf_tensors_verified": 9812,
+  "protected_files_unchanged": 346,
+  "previous_ml_artifacts_unchanged": true,
+  "six_model_training_closed": true,
+  "six_model_evaluation_closed": true,
+  "six_model_saving_closed": true,
+  "C_export_prueba_pc_closed": true,
+  "hardware_contacted": false,
+  "B1_B2_started": false,
+  "lstm_output": "entrenamiento/resultados/lstm_20261118_193911",
+  "lstm_models_external": 4,
+  "lstm_checkpoints_internal": 32,
+  "lstm_predictions_verified": 3202,
+  "lstm_mean_subject_f1_macro": 0.4013133171839842,
+  "lstm_random_f1_macro": 0.5859738725312497,
+  "previous_ml_gaf_artifacts_unchanged": true,
+  "previous_artifacts_verified": 243,
+  "fusion_output": "entrenamiento/resultados/cnn_lstm_20261118_195004",
+  "closure_output": "entrenamiento/resultados/cierre_seis_20261118_195852",
+  "fusion_models_external": 4,
+  "fusion_checkpoints_internal": 32,
+  "fusion_predictions_verified": 3202,
+  "random_grouped_session_evaluation_closed": true,
+  "three_subject_evaluations_closed": true,
+  "total_models_external": 24,
+  "total_predictions_verified": 19212,
+  "missing_runs": [],
+  "demonstrated_failures": [],
+  "source_model_artifacts_unchanged": 703,
+  "Part_A_complete": true,
+  "deployment_models_retrained_on_all_subjects": true,
+  "consolidation_output": "entrenamiento/resultados/consolidacion_seis_20261118_201150",
+  "central_readme": "README.md",
+  "consolidation_without_retraining": true,
+  "models_retrained_during_consolidation": 0,
+  "aggregation_views": 36,
+  "per_class_aggregation_views": 180,
+  "mean_matrices": "mean of row-normalized subject matrices",
+  "pooled_matrices": "sum of subject counts",
+  "deployment_output": "entrenamiento/despliegue/paquete_20261119_203134",
+  "selected_package": "six_new_deployment_models_default_without_valid_independent_comparison",
+  "deployment_manifest": "entrenamiento/despliegue/paquete_20261119_203134/manifiesto_paquete_seleccionado.json",
+  "numerical_equivalence_real_windows": 2453,
+  "numerical_equivalence_classes_matching": 14718,
+  "numerical_equivalence_checks": 26,
+  "independent_package_comparison_pending": true,
+  "deployment_superiority_demonstrated": false,
+  "final_cleanup_audit_pending": false,
+  "historical_artifacts_preserved_this_stage": 843,
+  "final_cleanup_completed": true,
+  "final_software_audit_completed": true,
+  "final_audit": "verificacion/cierre_rf3_20261119_213751/resultado_final.json",
+  "final_report": "../Digest_IEEE.pdf",
+  "final_requirements_status": {
+    "RF1": {
+      "status": "verified",
+      "blocking": false
+    },
+    "RF2": {
+      "status": "verified",
+      "blocking": false
+    },
+    "RF4": {
+      "status": "verified",
+      "blocking": false
+    },
+    "RF5": {
+      "status": "verified",
+      "blocking": false
+    },
+    "RF6": {
+      "status": "verified",
+      "blocking": false
+    },
+    "RF7": {
+      "status": "verified",
+      "blocking": false
+    },
+    "RF3": {
+      "status": "documented_by_group_confirmation",
+      "blocking": false,
+      "evidence": "verificacion/cierre_rf3_20261119_213751/confirmacion_montaje.json",
+      "physical_measurement_verified": false,
+      "note": "Posición y orientación descritas mediante referencias físicas de placa; no se infieren ejes anatómicos ni se borran diferencias descriptivas de Quieto."
+    }
+  },
+  "final_documentary_pending": [],
+  "protected_files_verified_final_audit": 1685,
+  "read_only_reference_files_unchanged": 1905,
+  "historical_predictions_reproduced_final_audit": 19212,
+  "python_C_matching_classes_final_audit": 14718,
+  "mounting_confirmation": "verificacion/cierre_rf3_20261119_213751/confirmacion_montaje.json",
+  "final_report_source": "entrenamiento/digest/Digest_IEEE_Parte_A.tex",
+  "part_a_prompt_archive": "../prompts_Parte_A.md",
+  "readme_draft": "README.md"
+}

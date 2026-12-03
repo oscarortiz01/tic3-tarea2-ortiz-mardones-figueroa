@@ -1,0 +1,12 @@
+{
+  "role": "deployment_refit_all_subjects",
+  "best_params": {
+    "model__max_depth": null,
+    "model__max_features": "sqrt",
+    "model__min_samples_leaf": 3
+  },
+  "seed": 20261119,
+  "windows": 2453,
+  "internal_cv_best_f1": 0.7709280155773052,
+  "independent_test_performed": false
+}

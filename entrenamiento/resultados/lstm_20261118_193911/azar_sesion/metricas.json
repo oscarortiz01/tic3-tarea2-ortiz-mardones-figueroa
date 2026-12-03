@@ -1,0 +1,116 @@
+{
+  "accuracy": 0.5287049399198932,
+  "precision_macro": 0.583648247177659,
+  "recall_macro": 0.5889282845825925,
+  "f1_macro": 0.5859738725312497,
+  "f1_weighted": 0.5244629229461464,
+  "class_order": [
+    "caminar",
+    "trotar",
+    "correr",
+    "saltar",
+    "quieto"
+  ],
+  "n_test": 749,
+  "confusion_matrix": [
+    [
+      46,
+      0,
+      0,
+      0,
+      141
+    ],
+    [
+      1,
+      134,
+      17,
+      0,
+      0
+    ],
+    [
+      0,
+      19,
+      95,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      2,
+      121,
+      0
+    ],
+    [
+      173,
+      0,
+      0,
+      0,
+      0
+    ]
+  ],
+  "per_class": {
+    "caminar": {
+      "precision": 0.20909090909090908,
+      "recall": 0.24598930481283424,
+      "f1-score": 0.22604422604422605,
+      "support": 187.0
+    },
+    "trotar": {
+      "precision": 0.8758169934640523,
+      "recall": 0.881578947368421,
+      "f1-score": 0.8786885245901639,
+      "support": 152.0
+    },
+    "correr": {
+      "precision": 0.8333333333333334,
+      "recall": 0.8333333333333334,
+      "f1-score": 0.8333333333333334,
+      "support": 114.0
+    },
+    "saltar": {
+      "precision": 1.0,
+      "recall": 0.983739837398374,
+      "f1-score": 0.9918032786885246,
+      "support": 123.0
+    },
+    "quieto": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 173.0
+    },
+    "accuracy": 0.5287049399198932,
+    "macro avg": {
+      "precision": 0.583648247177659,
+      "recall": 0.5889282845825925,
+      "f1-score": 0.5859738725312497,
+      "support": 749.0
+    },
+    "weighted avg": {
+      "precision": 0.5209935687670707,
+      "recall": 0.5287049399198932,
+      "f1-score": 0.5244629229461464,
+      "support": 749.0
+    }
+  },
+  "trotar_correr": {
+    "trotar_support": 152,
+    "correr_support": 114,
+    "trotar_predicted_correr": 17,
+    "correr_predicted_trotar": 19,
+    "accuracy_on_these_true_classes": 0.8609022556390977
+  },
+  "model": "LSTM",
+  "evaluation": "azar_sesion",
+  "n_train": 1704,
+  "selected_candidate": {
+    "id": "h16_lr0.003",
+    "hidden": 16,
+    "learning_rate": 0.003
+  },
+  "selected_epochs": 22,
+  "best_inner_f1": 0.5786706065608496,
+  "seed": 20271117,
+  "training_seconds": 9.005625175000205
+}

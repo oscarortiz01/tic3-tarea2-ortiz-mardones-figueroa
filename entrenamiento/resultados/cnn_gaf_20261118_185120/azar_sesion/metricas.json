@@ -1,0 +1,119 @@
+{
+  "accuracy": 0.6461949265687583,
+  "precision_macro": 0.802662486938349,
+  "recall_macro": 0.6806846449064456,
+  "f1_macro": 0.5991673178058011,
+  "f1_weighted": 0.56582638581222,
+  "class_order": [
+    "caminar",
+    "trotar",
+    "correr",
+    "saltar",
+    "quieto"
+  ],
+  "n_test": 749,
+  "confusion_matrix": [
+    [
+      178,
+      0,
+      0,
+      9,
+      0
+    ],
+    [
+      0,
+      66,
+      86,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      114,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      123,
+      0
+    ],
+    [
+      170,
+      0,
+      0,
+      0,
+      3
+    ]
+  ],
+  "per_class": {
+    "caminar": {
+      "precision": 0.5114942528735632,
+      "recall": 0.9518716577540107,
+      "f1-score": 0.6654205607476635,
+      "support": 187.0
+    },
+    "trotar": {
+      "precision": 1.0,
+      "recall": 0.4342105263157895,
+      "f1-score": 0.6055045871559633,
+      "support": 152.0
+    },
+    "correr": {
+      "precision": 0.57,
+      "recall": 1.0,
+      "f1-score": 0.7261146496815286,
+      "support": 114.0
+    },
+    "saltar": {
+      "precision": 0.9318181818181818,
+      "recall": 1.0,
+      "f1-score": 0.9647058823529412,
+      "support": 123.0
+    },
+    "quieto": {
+      "precision": 1.0,
+      "recall": 0.017341040462427744,
+      "f1-score": 0.03409090909090909,
+      "support": 173.0
+    },
+    "accuracy": 0.6461949265687583,
+    "macro avg": {
+      "precision": 0.802662486938349,
+      "recall": 0.6806846449064456,
+      "f1-score": 0.5991673178058011,
+      "support": 749.0
+    },
+    "weighted avg": {
+      "precision": 0.8013926056755576,
+      "recall": 0.6461949265687583,
+      "f1-score": 0.56582638581222,
+      "support": 749.0
+    }
+  },
+  "trotar_correr": {
+    "trotar_support": 152,
+    "correr_support": 114,
+    "trotar_predicted_correr": 86,
+    "correr_predicted_trotar": 0,
+    "accuracy_on_these_true_classes": 0.6766917293233082
+  },
+  "model": "CNN_GASF",
+  "evaluation": "azar_sesion",
+  "n_train": 1704,
+  "selected_epochs": 7,
+  "seed": 20261217,
+  "training_seconds": 0.7141333849999683,
+  "inner_best_epochs": [
+    4,
+    9
+  ],
+  "test_clipped_paa_points_per_axis": [
+    0,
+    0,
+    0
+  ]
+}

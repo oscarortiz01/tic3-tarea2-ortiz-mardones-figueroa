@@ -1,0 +1,29 @@
+{
+  "status": "ml_stage_completed_pc_only",
+  "output": "entrenamiento/resultados/ml_20261118_163828",
+  "dataset_closed": true,
+  "ml_models_completed": [
+    "Naive Bayes",
+    "Random Forest",
+    "SVM"
+  ],
+  "ml_evaluation_protocols": [
+    "random_grouped_session",
+    "LOSO S01",
+    "LOSO S02",
+    "LOSO S03"
+  ],
+  "saved_pipelines": 12,
+  "verified_predictions": 9606,
+  "protected_files_unchanged": 346,
+  "dl_models_pending": [
+    "CNN sobre GAF",
+    "LSTM",
+    "CNN+LSTM"
+  ],
+  "six_model_training_closed": false,
+  "six_model_evaluation_closed": false,
+  "c_export_prueba_pc_closed": false,
+  "hardware_contacted": false,
+  "B1_B2_started": false
+}

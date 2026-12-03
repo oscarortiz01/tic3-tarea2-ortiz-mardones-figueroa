@@ -1,0 +1,115 @@
+{
+  "accuracy": 0.7120786516853933,
+  "precision_macro": 0.548342175066313,
+  "recall_macro": 0.7433333333333334,
+  "f1_macro": 0.5872762694946084,
+  "f1_weighted": 0.6481684004703144,
+  "class_order": [
+    "caminar",
+    "trotar",
+    "correr",
+    "saltar",
+    "quieto"
+  ],
+  "n_test": 712,
+  "confusion_matrix": [
+    [
+      181,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      89,
+      65,
+      0
+    ],
+    [
+      0,
+      0,
+      28,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      169,
+      0
+    ],
+    [
+      51,
+      0,
+      0,
+      0,
+      129
+    ]
+  ],
+  "per_class": {
+    "caminar": {
+      "precision": 0.7801724137931034,
+      "recall": 1.0,
+      "f1-score": 0.8765133171912833,
+      "support": 181.0
+    },
+    "trotar": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 154.0
+    },
+    "correr": {
+      "precision": 0.23931623931623933,
+      "recall": 1.0,
+      "f1-score": 0.38620689655172413,
+      "support": 28.0
+    },
+    "saltar": {
+      "precision": 0.7222222222222222,
+      "recall": 1.0,
+      "f1-score": 0.8387096774193549,
+      "support": 169.0
+    },
+    "quieto": {
+      "precision": 1.0,
+      "recall": 0.7166666666666667,
+      "f1-score": 0.8349514563106796,
+      "support": 180.0
+    },
+    "accuracy": 0.7120786516853933,
+    "macro avg": {
+      "precision": 0.548342175066313,
+      "recall": 0.7433333333333334,
+      "f1-score": 0.5872762694946084,
+      "support": 712.0
+    },
+    "weighted avg": {
+      "precision": 0.6319769903833735,
+      "recall": 0.7120786516853933,
+      "f1-score": 0.6481684004703144,
+      "support": 712.0
+    }
+  },
+  "trotar_correr": {
+    "trotar_support": 154,
+    "correr_support": 28,
+    "trotar_predicted_correr": 89,
+    "correr_predicted_trotar": 0,
+    "accuracy_on_these_true_classes": 0.15384615384615385
+  },
+  "model": "svm",
+  "evaluation": "sujeto_S02",
+  "n_train": 1741,
+  "inner_folds": 2,
+  "best_inner_f1": 0.7219742014218021,
+  "best_params": {
+    "model__C": 10.0,
+    "model__gamma": 0.01
+  },
+  "search_and_refit_seconds": 2.15120257000126,
+  "seed": 20261118
+}

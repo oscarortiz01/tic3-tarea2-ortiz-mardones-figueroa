@@ -1,0 +1,33 @@
+{
+  "initial_contract_and_recurrence_tests_passed": 3,
+  "initial_tests": [
+    "training-only normalization and preservation",
+    "constant axes and invalid channels",
+    "independent NumPy gate recurrence over 400 steps and state reset"
+  ],
+  "saved_models_verified": {
+    "status": "verified",
+    "outer_models_reloaded": 4,
+    "inner_checkpoints_reloaded": 32,
+    "test_predictions_reproduced": 3202,
+    "logits_and_probabilities_bitwise_reproduced": true,
+    "training_only_normalizers_verified": true,
+    "hyperparameter_epoch_selection_verified": true,
+    "independent_numpy_400_step_windows": 4,
+    "numpy_max_abs_logit_difference": 1.1038739300417433e-06,
+    "protected_files_unchanged": 346,
+    "previous_artifacts_verified": 243,
+    "original_shape_preserved": [
+      400,
+      3
+    ],
+    "CNN_LSTM_trained": false,
+    "hardware_access": false,
+    "C_equivalence_verified": false
+  },
+  "required_artifacts_present": true,
+  "executed_source_matches_snapshot": true,
+  "readonly_reference_unchanged": true,
+  "protected_files_final": 346,
+  "previous_ml_gaf_files_final": 243
+}

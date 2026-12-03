@@ -1,0 +1,14 @@
+{
+  "metricas": "Accuracy global; precision/recall/F1 macro de cinco clases; zero_division=0",
+  "media_sujetos": "Media aritmética de las tres métricas externas; no F1 calculado de promedios de P/R",
+  "matriz_media": "Media aritmética de matrices de cada sujeto normalizadas por fila; proporciones",
+  "loso": "Concatenación de 2453 predicciones, una por ventana con su sujeto reservado; matriz suma de conteos",
+  "evaluations": 24,
+  "additional_aggregation_views": 12,
+  "independent_external_evaluations_not_36": true,
+  "models_retrained": 0,
+  "deployment_models_created": 0,
+  "README_sha256": "e39a904ef2a4f50f6b6d6c434105f234339054b343fc4f4ce0b00e3f69abd41a",
+  "audit_script_sha256": "7efbe8028ada97b6d5af9c32d389874bdbbffa1960fe2e8ec567ea645161127a",
+  "consolidation_script_sha256": "b01119634e1201a405db1d01e0e72a29af986274fc1068c2a748bb0626afcb73"
+}

@@ -1,0 +1,29 @@
+{
+  "candidates": [
+    {
+      "candidate": {
+        "id": "cnn_fixed",
+        "hidden": null,
+        "learning_rate": 0.001
+      },
+      "fold_f1": [
+        0.9988667100077853,
+        0.7935076795350768,
+        0.8639390408473581
+      ],
+      "mean_f1": 0.8854378101300734,
+      "best_epochs": [
+        16,
+        27,
+        13
+      ]
+    }
+  ],
+  "selected": {
+    "id": "cnn_fixed",
+    "hidden": null,
+    "learning_rate": 0.001
+  },
+  "epochs": 16,
+  "role": "internal selection only"
+}

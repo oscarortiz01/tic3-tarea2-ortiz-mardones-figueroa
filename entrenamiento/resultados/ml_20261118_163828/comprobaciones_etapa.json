@@ -1,0 +1,28 @@
+{
+  "initial_contract_tests_passed": 3,
+  "tests": [
+    "known_frequency_constant_signal_and_correlations",
+    "only_three_finite_acceleration_channels_accepted",
+    "all_fixed_outer_and_inner_partitions_exclude_test_groups"
+  ],
+  "saved_results_verified": {
+    "status": "verified",
+    "models_reloaded": 12,
+    "predictions_reproduced": 9606,
+    "protected_files_unchanged": 346,
+    "all_scalers_match_training_only": true,
+    "fixed_outer_partitions_unchanged": true,
+    "inner_partitions_exclude_outer_test": true,
+    "input_columns": [
+      "ax",
+      "ay",
+      "az"
+    ],
+    "hardware_access": false,
+    "dl_training": false
+  },
+  "candidate_selection_matches_saved_inner_validation": true,
+  "training_source_snapshot_matches_executed_code": true,
+  "readonly_reference_script_unchanged": true,
+  "protected_files_final_check": 346
+}

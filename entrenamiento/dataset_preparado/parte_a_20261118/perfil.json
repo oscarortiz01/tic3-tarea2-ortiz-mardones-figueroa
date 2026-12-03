@@ -1,0 +1,48 @@
+{
+  "status": "prepared_no_training",
+  "input_columns": [
+    "ax",
+    "ay",
+    "az"
+  ],
+  "unit_acc": "g",
+  "fs_hz": 200,
+  "range_g": 8,
+  "window_samples": 400,
+  "step_samples": 200,
+  "shape": [
+    2453,
+    400,
+    3
+  ],
+  "dtype": "float32",
+  "gyroscope_used": false,
+  "class_map": {
+    "caminar": 0,
+    "trotar": 1,
+    "correr": 2,
+    "saltar": 3,
+    "quieto": 4
+  },
+  "review_manifest_sha256": {
+    "S01": "99822382fdb144a69e6b9629200e307350df2dc8cf1f7fc21c88d52c787dbbf2",
+    "S02": "6b8e426f5eaff102a20c6e65a6f31bedd468034eda43b70f67df8e78dc34706e",
+    "S03": "46058ddc0cd6651560d97c472eacadf1b2d8fce8843b8e74e2ea18ef5bde443e"
+  },
+  "models": [
+    "Naive Bayes",
+    "Random Forest",
+    "SVM",
+    "CNN sobre GAF",
+    "LSTM",
+    "CNN+LSTM"
+  ],
+  "representations": "Características ML, GAF y secuencias derivados exclusivamente de ax/ay/az; nunca columnas del giroscopio.",
+  "model_training": false,
+  "normalizer_fitted": false,
+  "files_sha256": {
+    "ventanas_acelerometro.npz": "2960b2e0524051f993773110826ed69dbd33ee402c13a3602847ded004a54b29",
+    "particiones.json": "0cfa317ca16300fb179c15cd2ec9770c872689e612f43c40ec478e7db7e96266",
+    "indice_ventanas.csv": "4b068fceb33616a182fc282cb70e8be86185109113ac1425d7f0d61b807d5f40"
+  }
+}
