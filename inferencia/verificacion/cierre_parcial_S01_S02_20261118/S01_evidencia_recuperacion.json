@@ -1,0 +1,12 @@
+{
+  "20261118_141200_755b69a118": {
+    "basis": "Confirmación explícita del grupo y fallo de transporte documentado; actividad mantenida hasta la detención inesperada. Se conserva el recorte inicial y se recupera el final realmente recibido.",
+    "activity_continued_until_failure": true,
+    "trim_end_s": 0,
+    "question": "Para evaluar el recorte final de las copias revisadas: ¿Gabriel seguía corriendo y Joaquín seguía trotando cuando esas dos grabaciones se detuvieron, sin haber pasado antes a caminar o quedarse quietos?",
+    "answer": "Sí, ambos seguían con la actividad indicada",
+    "original_trim_end_s": 2,
+    "initial_trim_preserved": true,
+    "scope": "Solo copia revisada; no contar muestras no recibidas ni ocultar transport_ok=false"
+  }
+}

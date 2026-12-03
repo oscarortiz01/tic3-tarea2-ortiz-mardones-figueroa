@@ -1,0 +1,146 @@
+{
+  "format": "TIC3M1",
+  "version": 1,
+  "source_package": "entrenamiento/despliegue/paquete_20261119_203134",
+  "retrained": false,
+  "fs_hz": 200,
+  "range_g": 8,
+  "window_samples": 400,
+  "class_order": [
+    "caminar",
+    "trotar",
+    "correr",
+    "saltar",
+    "quieto"
+  ],
+  "max_flash_bytes": 475408,
+  "max_scratch_ram_bytes": 53248,
+  "models": [
+    {
+      "model_id": 0,
+      "model": "naive_bayes",
+      "display_name": "Naive Bayes",
+      "filename": "naive_bayes.bin",
+      "path": "inferencia/b2_esp32/modelos_bin/naive_bayes.bin",
+      "flash_bytes": 3608,
+      "flash_kb": 3.52,
+      "payload_bytes": 3544,
+      "payload_crc32": "0x3a9c9054",
+      "sha256": "8c279c5b0f39b7c7220ef44abcc8b78a27fc0c562e28c81f20a52680d064aad2",
+      "scratch_ram_bytes": 16000,
+      "scratch_ram_kb": 15.62,
+      "confidence_type": "probabilidad",
+      "params": {
+        "param0": 35,
+        "param1": 0,
+        "param2": 0,
+        "param3": 0
+      }
+    },
+    {
+      "model_id": 1,
+      "model": "random_forest",
+      "display_name": "Random Forest",
+      "filename": "random_forest.bin",
+      "path": "inferencia/b2_esp32/modelos_bin/random_forest.bin",
+      "flash_bytes": 475408,
+      "flash_kb": 464.27,
+      "payload_bytes": 475344,
+      "payload_crc32": "0x4376f4be",
+      "sha256": "f47c8c774ddf4077b4b64d5e6e52025a8160df5c1dd15e94d457b8424d7edf64",
+      "scratch_ram_bytes": 16000,
+      "scratch_ram_kb": 15.62,
+      "confidence_type": "probabilidad",
+      "params": {
+        "param0": 35,
+        "param1": 200,
+        "param2": 11746,
+        "param3": 5973
+      }
+    },
+    {
+      "model_id": 2,
+      "model": "svm",
+      "display_name": "SVM",
+      "filename": "svm.bin",
+      "path": "inferencia/b2_esp32/modelos_bin/svm.bin",
+      "flash_bytes": 430192,
+      "flash_kb": 420.11,
+      "payload_bytes": 430128,
+      "payload_crc32": "0xe1fa38f9",
+      "sha256": "f77300cb5d8eed33fce1c85c0ad17d382ecb30ad624d2f29d51262acf72301d5",
+      "scratch_ram_bytes": 16000,
+      "scratch_ram_kb": 15.62,
+      "confidence_type": "margen_ovr",
+      "params": {
+        "param0": 35,
+        "param1": 1376,
+        "param2": 0,
+        "param3": 0
+      }
+    },
+    {
+      "model_id": 3,
+      "model": "cnn_gaf",
+      "display_name": "CNN sobre GAF",
+      "filename": "cnn_gaf.bin",
+      "path": "inferencia/b2_esp32/modelos_bin/cnn_gaf.bin",
+      "flash_bytes": 137528,
+      "flash_kb": 134.3,
+      "payload_bytes": 137464,
+      "payload_crc32": "0xc2235f37",
+      "sha256": "290b1533b884c8c541ba066ed7b50804c2d2082ee93b3b1a6a01d2a32775278a",
+      "scratch_ram_bytes": 53248,
+      "scratch_ram_kb": 52.0,
+      "confidence_type": "probabilidad",
+      "params": {
+        "param0": 0,
+        "param1": 0,
+        "param2": 0,
+        "param3": 0
+      }
+    },
+    {
+      "model_id": 4,
+      "model": "lstm",
+      "display_name": "LSTM",
+      "filename": "lstm.bin",
+      "path": "inferencia/b2_esp32/modelos_bin/lstm.bin",
+      "flash_bytes": 6920,
+      "flash_kb": 6.76,
+      "payload_bytes": 6856,
+      "payload_crc32": "0xab37a940",
+      "sha256": "fd654df2265c6ffcd09d5590563a5bba19843fe4a39a3dbe899b1e1f7b8e33ec",
+      "scratch_ram_bytes": 4800,
+      "scratch_ram_kb": 4.69,
+      "confidence_type": "probabilidad",
+      "params": {
+        "param0": 16,
+        "param1": 0,
+        "param2": 0,
+        "param3": 0
+      }
+    },
+    {
+      "model_id": 5,
+      "model": "cnn_lstm",
+      "display_name": "CNN+LSTM",
+      "filename": "cnn_lstm.bin",
+      "path": "inferencia/b2_esp32/modelos_bin/cnn_lstm.bin",
+      "flash_bytes": 146856,
+      "flash_kb": 143.41,
+      "payload_bytes": 146792,
+      "payload_crc32": "0x534a3069",
+      "sha256": "112ad15ac2bdee5a2cb5f9d4e8378648423d08317bbdcebc017db2ea662635bb",
+      "scratch_ram_bytes": 53248,
+      "scratch_ram_kb": 52.0,
+      "confidence_type": "probabilidad",
+      "params": {
+        "param0": 16,
+        "param1": 0,
+        "param2": 0,
+        "param3": 0
+      }
+    }
+  ]
+}

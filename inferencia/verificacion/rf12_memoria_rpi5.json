@@ -1,0 +1,80 @@
+[
+  {
+    "model": "naive_bayes",
+    "artifact_bytes": 6187,
+    "artifact_kb": 6.04,
+    "rss_before_kb": 241296,
+    "rss_after_load_kb": 358512,
+    "rss_after_infer_kb": 358896,
+    "rss_delta_kb": 117600,
+    "tracemalloc_current_kb": 49807.23,
+    "tracemalloc_peak_kb": 51314.62,
+    "load_ms": 3110.77,
+    "infer_mean_ms": 4.297
+  },
+  {
+    "model": "random_forest",
+    "artifact_bytes": 402445,
+    "artifact_kb": 393.01,
+    "rss_before_kb": 241424,
+    "rss_after_load_kb": 368864,
+    "rss_after_infer_kb": 369312,
+    "rss_delta_kb": 127888,
+    "tracemalloc_current_kb": 52044.97,
+    "tracemalloc_peak_kb": 55342.25,
+    "load_ms": 3296.92,
+    "infer_mean_ms": 105.711
+  },
+  {
+    "model": "svm",
+    "artifact_bytes": 328823,
+    "artifact_kb": 321.12,
+    "rss_before_kb": 241440,
+    "rss_after_load_kb": 359888,
+    "rss_after_infer_kb": 360496,
+    "rss_delta_kb": 119056,
+    "tracemalloc_current_kb": 50133.88,
+    "tracemalloc_peak_kb": 52115.96,
+    "load_ms": 3154.9,
+    "infer_mean_ms": 5.17
+  },
+  {
+    "model": "cnn_gaf",
+    "artifact_bytes": 456816,
+    "artifact_kb": 446.11,
+    "rss_before_kb": 241408,
+    "rss_after_load_kb": 245424,
+    "rss_after_infer_kb": 254912,
+    "rss_delta_kb": 13504,
+    "tracemalloc_current_kb": 245.93,
+    "tracemalloc_peak_kb": 1996.05,
+    "load_ms": 59.37,
+    "infer_mean_ms": 2.588
+  },
+  {
+    "model": "lstm",
+    "artifact_bytes": 64157,
+    "artifact_kb": 62.65,
+    "rss_before_kb": 241440,
+    "rss_after_load_kb": 244896,
+    "rss_after_infer_kb": 254928,
+    "rss_delta_kb": 13488,
+    "tracemalloc_current_kb": 188.55,
+    "tracemalloc_peak_kb": 1612.99,
+    "load_ms": 54.39,
+    "infer_mean_ms": 1.831
+  },
+  {
+    "model": "cnn_lstm",
+    "artifact_bytes": 493559,
+    "artifact_kb": 481.99,
+    "rss_before_kb": 241424,
+    "rss_after_load_kb": 245696,
+    "rss_after_infer_kb": 257408,
+    "rss_delta_kb": 15984,
+    "tracemalloc_current_kb": 279.85,
+    "tracemalloc_peak_kb": 2030.31,
+    "load_ms": 88.04,
+    "infer_mean_ms": 4.543
+  }
+]

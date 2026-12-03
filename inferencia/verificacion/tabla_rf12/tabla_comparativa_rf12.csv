@@ -1,0 +1,7 @@
+model,display_name,f1_azar_pct,f1_por_sujeto_media_pct,f1_loso_consolidado_pct,rpi_infer_live_ms,rpi_cadence_s,rpi_artifact_kb,rpi_rss_mb,esp32_tested_live,esp32_preds,esp32_load_ms,esp32_infer_ms,esp32_infer_max_ms,esp32_cadence_s,esp32_flash_kb,esp32_scratch_ram_kb,esp32_heap_delta_kb,esp32_free_heap_min_kb,esp32_stack_hwm_bytes,esp32_resets
+naive_bayes,Naive Bayes,84.14,69.73,74.49,2.98,0.9928,6.04,350.5,True,30,46,781.16,782.99,1.0,3.52,15.62,60.91,156.3,4876,0
+random_forest,Random Forest,95.92,74.43,76.8,28.14,1.0,393.01,360.7,True,44,5525,782.03,788.7,1.0,464.27,15.62,61.1,156.4,4876,0
+svm,SVM,85.78,66.19,71.48,2.94,0.9999,321.12,352.0,True,44,3275,884.5,889.36,1.0,420.11,15.62,61.1,156.4,4876,0
+cnn_gaf,CNN sobre GAF,59.92,77.56,83.65,2.0,1.0002,446.11,248.9,True,37,686,882.89,894.04,1.0,134.3,52.0,99.0,118.5,5820,1
+lstm,LSTM,58.6,40.13,49.27,2.44,0.9999,62.65,249.0,True,33,66,846.2,847.89,0.999,6.76,4.69,50.16,167.3,5244,0
+cnn_lstm,CNN+LSTM,52.63,76.57,82.63,4.63,0.998,481.99,251.4,True,35,1034,1716.77,1729.34,1.723,143.41,52.0,97.48,119.9,5244,20

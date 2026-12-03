@@ -1,0 +1,27 @@
+{
+  "created_at": "2026-11-19T21:37:52.427899-03:00",
+  "source": {
+    "type": "group_confirmation_in_conversation",
+    "text_original": "considera esto  placa pegada a la espalda con cinta, vertical, LED rojo arriba, cara con componentes hacia fuera y cara inferior hacia el cuerpo.o, todas las capturas tuvieron exactamente la misma orientacion",
+    "received_in": "Chat 2, después de Prompt 39",
+    "not_a_new_physical_measurement": true
+  },
+  "mounting": {
+    "body_site": "espalda",
+    "attachment": "cinta",
+    "board_position": "vertical",
+    "physical_top_reference": "LED rojo arriba",
+    "components_face": "hacia fuera",
+    "bottom_face": "hacia el cuerpo",
+    "same_orientation_all_captures_reported": true
+  },
+  "scope": "Documentación de RF3, sin cambiar datos, revisiones, particiones, preprocesamientos o modelos",
+  "axis_anatomical_mapping_inferred": false,
+  "independent_classification_test_created": false,
+  "hardware_contacted": false,
+  "existing_signal_limitation": {
+    "path": "verificacion/orientacion_quieto_20261119_211140/resultado.json",
+    "sha256": "3c6bb864807a44948d26ef0e4a1694ce54f768d4663a8fbe40a8a9608f99b321",
+    "description": "El análisis previo conserva diferencias descriptivas de gravedad entre sesiones de Quieto; la declaración del grupo no las modifica ni demuestra su causa."
+  }
+}

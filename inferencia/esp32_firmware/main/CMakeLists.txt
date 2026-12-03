@@ -1,0 +1,25 @@
+idf_component_register(
+    SRCS
+        "main.c"
+        "bmi270_sensor.c"
+        "acquisition_wait.c"
+        "capture_diagnostics.c"
+        "b2_model_store.c"
+        "b2_local_infer.c"
+        "../../b2_esp32/tic3_single_runtime.c"
+    INCLUDE_DIRS
+        "."
+        "../../b2_esp32"
+    REQUIRES
+        esp_wifi
+        esp_event
+        esp_netif
+        nvs_flash
+        lwip
+        esp_driver_i2c
+        driver
+        esp_timer
+        esp_system
+        esp_partition
+        spi_flash
+)

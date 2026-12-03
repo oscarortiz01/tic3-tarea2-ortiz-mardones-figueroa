@@ -1,0 +1,171 @@
+{
+  "status": "part_A_closed_PC_only_RF3_documented_by_group",
+  "PC_only": true,
+  "hardware_contacted": false,
+  "B1_B2_started": false,
+  "protected_files_unchanged": 1685,
+  "protected_changed_or_missing": [],
+  "read_only_reference_files_unchanged": 1905,
+  "dataset_files_unchanged": 346,
+  "historical_artifact_files_unchanged": 843,
+  "selected_package_files_verified": 210,
+  "historical_models_reloaded": 24,
+  "historical_predictions_reproduced": 19212,
+  "deployment_models_reloaded": 6,
+  "real_windows": 2453,
+  "python_C_matching_classes": 14718,
+  "numerical_checks_passed": 26,
+  "preprocessing_equivalence_verified": true,
+  "compiled_binaries_and_output_reproduced": true,
+  "capture_tests": 67,
+  "training_tests": 12,
+  "classification_independent_package_comparison_performed": false,
+  "model_reload_and_prueba_pc_repeated_after_document_cleanup": true,
+  "historical_reload_report": "entrenamiento/resultados/auditoria_posterior_20261119_210641/auditoria_cierre.json",
+  "final_numerical_report": "verificacion/cierre_parte_a_20261119_210641/prueba_pc_posterior/resultado_prueba_pc.json",
+  "independent_package_comparison_pending": true,
+  "superiority_demonstrated": false,
+  "package_choice": "six_new_deployment_models_default_without_adequate_independent_set",
+  "final_cleanup_completed": true,
+  "final_software_audit_completed": true,
+  "prompts_fidelity_verified": true,
+  "paths_verified": true,
+  "historical_retired_links": 3,
+  "requirements": {
+    "RF1": {
+      "status": "verified",
+      "blocking": false
+    },
+    "RF2": {
+      "status": "verified",
+      "blocking": false
+    },
+    "RF4": {
+      "status": "verified",
+      "blocking": false
+    },
+    "RF5": {
+      "status": "verified",
+      "blocking": false
+    },
+    "RF6": {
+      "status": "verified",
+      "blocking": false
+    },
+    "RF7": {
+      "status": "verified",
+      "blocking": false
+    },
+    "RF3": {
+      "status": "documented_by_group_confirmation",
+      "blocking": false,
+      "evidence": "verificacion/cierre_rf3_20261119_213751/confirmacion_montaje.json",
+      "physical_measurement_verified": false,
+      "note": "Posición y orientación descritas mediante referencias físicas de placa; no se infieren ejes anatómicos ni se borran diferencias descriptivas de Quieto."
+    }
+  },
+  "Part_A_complete": true,
+  "blockers": [],
+  "not_a_new_independent_classification_evaluation": true,
+  "report": "../Digest_IEEE.pdf",
+  "manual": "README.md",
+  "prompts": "../prompts_Parte_A.md",
+  "changes": [
+    {
+      "path": "entrenamiento/README.md",
+      "action": "remove_redundant_regular_document_replace_with_relative_symlink",
+      "target": "../README.md",
+      "old_sha256": "2c66a4990694f5d28f264af9fd0ff22f525dcedd4074874a495c5d1e7576c533",
+      "technical_coverage": {
+        "manual": [
+          "Instalación en el PC",
+          "Recargar y verificar sin reentrenar",
+          "Reproducir entrenamientos"
+        ],
+        "informe": [
+          "Detalles de selección, guardado",
+          "35 características",
+          "FFT",
+          "dos folds"
+        ]
+      }
+    },
+    {
+      "path": "entrenamiento/README_CNN_GAF.md",
+      "action": "remove_redundant_regular_document_replace_with_relative_symlink",
+      "target": "../README.md",
+      "old_sha256": "dcf10b13f5429151e91e6720529b6e5d02d97612e159435f0e27ca6ff4bbfd34",
+      "technical_coverage": {
+        "manual": [
+          "Instalación en el PC",
+          "Reproducir entrenamientos"
+        ],
+        "informe": [
+          "GASF",
+          "PAA",
+          "NCHW",
+          "34357",
+          "preprocesamiento"
+        ]
+      }
+    },
+    {
+      "path": "entrenamiento/README_LSTM.md",
+      "action": "remove_redundant_regular_document_replace_with_relative_symlink",
+      "target": "../README.md",
+      "old_sha256": "986d51f143fd1c844da61cf63ad2ff942d7ac1c24d81ef8a1818c636f848d27a",
+      "technical_coverage": {
+        "manual": [
+          "Recargar y verificar sin reentrenar",
+          "Reproducir entrenamientos"
+        ],
+        "informe": [
+          "400 pasos",
+          "i/f/g/o",
+          "ambos biases",
+          "NumPy"
+        ]
+      }
+    },
+    {
+      "path": "entrenamiento/README_CNN_LSTM.md",
+      "action": "remove_redundant_regular_document_replace_with_relative_symlink",
+      "target": "../README.md",
+      "old_sha256": "82c30819b98c7b75db740158e1f655df546dbbc0d48ed3225edfa305414c22ac",
+      "technical_coverage": {
+        "manual": [
+          "Recargar y verificar sin reentrenar",
+          "Reproducir entrenamientos"
+        ],
+        "informe": [
+          "ambas ramas desde cero",
+          "concaten",
+          "validación interna"
+        ]
+      }
+    },
+    {
+      "path": "verificacion/seleccion_prompts.md",
+      "action": "delete_administrative_duplicate",
+      "reason": "Criterios de selección se informan en conversación; no es contenido técnico del proyecto.",
+      "old_sha256": "2e4d4b7730afe741ca8b402111be419bdc4eb62cb9e7d64e68761c7ce1fa79a3"
+    }
+  ],
+  "verification_code_changes": [
+    "entrenamiento/verificar_exportacion_pc.py: --output preserva el paquete y verifica los hashes C",
+    "herramientas/verificar_integridad_parte_a.py: auditoría de inventarios en solo lectura"
+  ],
+  "supersedes_audit": "verificacion/cierre_parte_a_20261119_210641/resultado_final.json",
+  "supersedes_audit_available": false,
+  "documentary_confirmation_only": true,
+  "numerical_retests_performed_this_update": false,
+  "models_retrained_this_update": false,
+  "remaining_nonblocking_limitations": [
+    "Comparación independiente de paquetes pendiente según regla por defecto autorizada",
+    "Montaje uniforme declarado por el grupo; diferencias descriptivas de Quieto conservadas, causa no demostrada"
+  ],
+  "documentation_and_links_verified": true,
+  "protected_files_rechecked": 1685,
+  "previous_audit_files_rechecked": 119,
+  "mounting_confirmation": "verificacion/cierre_rf3_20261119_213751/confirmacion_montaje.json"
+}
