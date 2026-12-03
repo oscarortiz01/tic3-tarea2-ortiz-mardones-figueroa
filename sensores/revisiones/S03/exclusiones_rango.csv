@@ -1,0 +1,13 @@
+session_id,label,sample_id,t_rel_s,ax,ay,az,classification,treatment
+20261117_134540_ad58f3e5b5,saltar,3909,19.545852,-0.4006342634844723,-8.0,-1.2116696323413194,recorte_en_fondo_de_escala,Excluir muestra y toda ventana que la atraviese; sin interpolación.
+20261117_134540_ad58f3e5b5,saltar,6121,30.605849,-0.5097653123135831,-7.99023417782831,2.6787108747635533,umbral_preventivo_98pct,Excluir muestra y toda ventana que la atraviese; sin interpolación.
+20261117_134711_c3fd8edd0b,saltar,2391,11.955848,-0.28637710125272137,-7.875487551814331,0.9282221757684838,umbral_preventivo_98pct,Excluir muestra y toda ventana que la atraviese; sin interpolación.
+20261117_134711_c3fd8edd0b,saltar,6761,33.805849,0.47802766490085813,-8.0,3.643310406713812,recorte_en_fondo_de_escala,Excluir muestra y toda ventana que la atraviese; sin interpolación.
+20261117_134827_ece18cbf7d,saltar,2474,12.370847,0.7795414336190238,-8.0,2.6787108747635533,recorte_en_fondo_de_escala,Excluir muestra y toda ventana que la atraviese; sin interpolación.
+20261117_134827_ece18cbf7d,saltar,2775,13.875849,0.30908210245088796,-8.0,0.3713378166856164,recorte_en_fondo_de_escala,Excluir muestra y toda ventana que la atraviese; sin interpolación.
+20261117_134827_ece18cbf7d,saltar,3252,16.263665,0.3920900613359302,-7.861084060306018,1.0424803577164476,umbral_preventivo_98pct,Excluir muestra y toda ventana que la atraviese; sin interpolación.
+20261117_134827_ece18cbf7d,saltar,3348,16.74273,-0.5080562679406322,-7.864502149051919,0.6650395394961582,umbral_preventivo_98pct,Excluir muestra y toda ventana que la atraviese; sin interpolación.
+20261117_134827_ece18cbf7d,saltar,3851,19.256796,0.6313481158193676,-8.0,1.4011227075504888,recorte_en_fondo_de_escala,Excluir muestra y toda ventana que la atraviese; sin interpolación.
+20261117_134827_ece18cbf7d,saltar,4142,20.710852,-0.36401319512779595,-7.853272014398394,2.851806682200344,umbral_preventivo_98pct,Excluir muestra y toda ventana que la atraviese; sin interpolación.
+20261117_134827_ece18cbf7d,saltar,6118,30.591316,0.0004884440660164277,-8.0,0.8801272605833796,recorte_en_fondo_de_escala,Excluir muestra y toda ventana que la atraviese; sin interpolación.
+20261117_134827_ece18cbf7d,saltar,6311,31.555848,-0.7387691005593143,-8.0,-1.0827632269939278,recorte_en_fondo_de_escala,Excluir muestra y toda ventana que la atraviese; sin interpolación.

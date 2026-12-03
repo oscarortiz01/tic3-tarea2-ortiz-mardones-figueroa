@@ -1,0 +1,16 @@
+.venv/
+.venv_*/
+__pycache__/
+*.py[cod]
+*.so
+*.o
+*.tmp
+inferencia/esp32_firmware/build/
+inferencia/esp32_firmware/sdkconfig
+inferencia/esp32_firmware/sdkconfig.old
+registros/
+**/gaf_todas_ventanas.npz
+entrenamiento/despliegue/*/c_export/prueba_pc
+entrenamiento/despliegue/*/c_export/libtic3_modelos.so
+entrenamiento/despliegue/*/prueba_pc_resultados/entradas_reales_f32.bin
+entrenamiento/despliegue/*/prueba_pc_resultados/salidas_c.bin

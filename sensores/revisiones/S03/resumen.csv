@@ -1,0 +1,6 @@
+activity,segments,useful_s,target_s,target_met,accepted_rows,windows,range_excluded_rows,exact_fullscale_rows,omitted_acquisition,lost_transport
+caminar,2,190.06910399994462,180,True,38020,183,0,0,0,20
+trotar,3,180.25872100002175,180,True,36062,167,0,0,0,0
+correr,5,180.3169440000035,180,True,36073,170,0,0,0,30
+saltar,6,180.40294199999366,180,True,36102,154,12,7,0,10
+quieto,2,189.7583379999441,180,True,37960,182,0,0,0,80

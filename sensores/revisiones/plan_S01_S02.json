@@ -1,0 +1,53 @@
+{
+  "status": "preparado_pendiente_de_captura",
+  "completed_review": [
+    "S03"
+  ],
+  "pending": [
+    {
+      "code": "S01",
+      "person": "Gabriel"
+    },
+    {
+      "code": "S02",
+      "person": "Joaquin"
+    }
+  ],
+  "parameters": {
+    "protocol": "UDP",
+    "fs_hz": 200,
+    "range_g": 8,
+    "mode": "parallel",
+    "acceleration_unit": "g"
+  },
+  "mounting": "ESP32 y bateria sujetos al cuerpo con cinta; misma posicion relativa y orientacion del registro de Oscar, documentadas por el grupo; no se inventa un punto corporal",
+  "activities": [
+    "caminar",
+    "trotar",
+    "correr",
+    "saltar",
+    "quieto"
+  ],
+  "target_reviewed_s_per_activity_person": 180,
+  "recommended_segments_per_activity": 3,
+  "recommended_useful_target_s": 65,
+  "countdown_s": 3,
+  "transition_trim_s_per_end": 2,
+  "rest_handling": "Descansos fuera de la grabacion; cada inicio genera un segmento nuevo",
+  "range_policy": {
+    "exclude_axis_absolute_g_at_or_above": 7.84,
+    "full_scale_g": 8,
+    "treatment": "Excluir muestras afectadas y ventanas que las atraviesan; sin interpolacion ni cambio de rango"
+  },
+  "continuity": {
+    "min_interval_us": 2500,
+    "max_interval_us": 7500,
+    "window_samples": 400,
+    "step_samples": 200
+  },
+  "capture_root": "sensores/dataset",
+  "reviewed_root": "dataset_revisado/<sujeto>/dataset",
+  "review_tool": "herramientas/cerrar_revision_dataset.py --subject S01 o S02, despues de capturar cada persona",
+  "network": "Activacion de hotspot y reconexion al laboratorio manuales; no interrumpir grabaciones",
+  "models": "Sin cambios ni entrenamiento; alcance posterior: Naive Bayes, Random Forest, SVM, CNN sobre GAF, LSTM y CNN+LSTM"
+}
